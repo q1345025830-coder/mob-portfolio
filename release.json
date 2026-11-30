@@ -1,12 +1,13 @@
 {
-  "version": "2026-11-25.8",
-  "productionBaseline": "5d516a7897cf96e876eb6e927633e1668fb6d1a2",
+  "version": "2026-11-30.1",
+  "productionBaseline": "cf896786610fba054b9acd85c293783d8f6698e3",
   "projects": 23,
   "originals": 195,
   "references": 25,
   "motionBuild": "1125-3",
-  "gridBuild": "1125-6",
+  "gridBuild": "1130-1",
   "caseHeaderBuild": "1125-6",
   "rootEntry": "direct",
-  "wordmarkBuild": "1125-8"
+  "wordmarkBuild": "1125-8",
+  "entryBuild": "1130-1"
 }

@@ -458,6 +458,11 @@ function prepareCase(link) {
 
   for (const node of preparedCase?.assets || []) node.remove();
   const assets = [];
+  // The grid's persistent rules already cover cases with a first-screen preview.
+  if (link.dataset.casePreview && document.getElementById('case-document-hints') && HTMLScriptElement.supports?.('speculationrules')) {
+    preparedCase = { href: target.href, assets };
+    return;
+  }
   // Prefetch the navigation itself so the browser can reuse it when following the link.
   if (HTMLScriptElement.supports?.('speculationrules')) {
     const hint = document.createElement('script');
@@ -468,14 +473,6 @@ function prepareCase(link) {
     const hint = document.createElement('link');
     hint.rel = 'prefetch';
     hint.href = target.href;
-    assets.push(hint);
-  }
-  if (link.dataset.casePreview) {
-    const hint = document.createElement('link');
-    hint.rel = 'preload';
-    hint.as = 'image';
-    hint.href = new URL(link.dataset.casePreview, location.href).href;
-    hint.fetchPriority = 'low';
     assets.push(hint);
   }
   preparedCase = { href: target.href, assets };

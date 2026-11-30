@@ -2,7 +2,7 @@
 (() => {
   if(!document.body.dataset.project || !document.querySelector('.case-story'))return;
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-  const frames=[...document.querySelectorAll('.case-story .parallax-frame')];
+  const frames=[...document.querySelectorAll('.case-story:not(.case-story--editorial) .parallax-frame')];
   const visible=new Set();
   if('IntersectionObserver' in window){
     const observeText=new IntersectionObserver(entries=>entries.forEach(entry=>{
@@ -26,7 +26,9 @@
     });
   }
   function queue(){if(!pending){pending=true;requestAnimationFrame(update);}}
-  addEventListener('scroll',queue,{passive:true});addEventListener('resize',queue,{passive:true});
+  if(frames.length){
+    addEventListener('scroll',queue,{passive:true});addEventListener('resize',queue,{passive:true});
+  }
   reduced.addEventListener('change',()=>{
     if(reduced.matches){frames.forEach(frame=>{frame.style.removeProperty('--image-offset');frame.style.removeProperty('--depth-scale');});document.querySelectorAll('[data-reveal]').forEach(el=>el.classList.add('is-visible'));}
     else queue();

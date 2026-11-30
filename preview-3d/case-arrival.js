@@ -38,19 +38,25 @@
 
   function upgradeHero() {
     const hero = document.querySelector('img[data-entry-srcset]');
-    if (!hero) return;
+    if (!hero) {
+      if (document.readyState === 'loading') addEventListener('DOMContentLoaded', upgradeHero, { once: true });
+      return;
+    }
     const width = hero.clientWidth || innerWidth;
-    if (width * devicePixelRatio <= 896) return;
+    const useMedium = width * devicePixelRatio <= 896;
+    if (useMedium && !hero.dataset.entryMedium) return;
     const upgrade = () => {
       const next = new Image();
       next.fetchPriority = 'low';
-      next.sizes = hero.dataset.entrySizes;
-      next.srcset = hero.dataset.entrySrcset;
-      next.src = hero.dataset.entrySrc;
+      if (!useMedium) {
+        next.sizes = hero.dataset.entrySizes;
+        next.srcset = hero.dataset.entrySrcset;
+      }
+      next.src = useMedium ? hero.dataset.entryMedium : hero.dataset.entrySrc;
       next.decode().then(() => {
         hero.sizes = next.sizes;
         hero.srcset = next.srcset;
-        hero.src = hero.dataset.entrySrc;
+        hero.src = next.src;
       }, () => {});
     };
     // Keep the light rendition on screen while the responsive image is decoded.

@@ -52,7 +52,16 @@
         }
       });
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    if (!reduced.matches) figures.forEach(f => { f.classList.add('reveal-ready'); observer.observe(f); });
+    if (!reduced.matches) {
+      for (const figure of figures) {
+        // The initial lightweight hero is already exposed by the page transition.
+        if (figure.querySelector('img[data-entry-srcset]')) continue;
+        // The Tibet editorial spread has its own gentle, once-only reveal.
+        if (document.body.dataset.project === 'xt5-tibet' && figure.closest('.editorial-story')) continue;
+        figure.classList.add('reveal-ready');
+        observer.observe(figure);
+      }
+    }
     reduced.addEventListener('change', e => {
       if (e.matches) figures.forEach(f => f.classList.add('is-visible'));
     });
