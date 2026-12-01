@@ -1,5 +1,6 @@
 window.mobResearch = {
   "cases": {
+    "booth-collection": {"tone":"#222431"},
     "xt5": {
       "tone": "#17232e",
       "brand": "CADILLAC"
@@ -93,6 +94,7 @@ window.mobResearch = {
     }
   },
   "routes": {
+    "booth-collection.html": "booth-collection",
     "xt5-hummingbird.html": "xt5",
     "chengdu-motor-show.html": "chengdu-motor-show",
     "service-skills-competition.html": "service-skills-competition",

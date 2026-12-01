@@ -105,3 +105,5 @@
 [data-case-theme="cadillac-fengfan-outdoor"] .case-inline-reference + .pair {
   margin-top: clamp(26px, 4.4vw, 64px);
 }
+
+[data-case-theme="booth-collection"] { --case-tone: #222431; }
