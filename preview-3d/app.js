@@ -225,6 +225,7 @@ function refreshLayout() {
 }
 
 function fallback(reason = stage.dataset.renderReason || 'webgl-unavailable', error) {
+  if (stage.classList.contains('is-flat-ready')) return;
   stage.dataset.renderer = 'flat';
   stage.dataset.renderReason = reason;
   if (error) console.warn('MOB grid fell back to flat mode', error);
@@ -242,6 +243,30 @@ function fallback(reason = stage.dataset.renderReason || 'webgl-unavailable', er
   for (const link of links) {
     requestCover(link.querySelector('.artwork img'), '(max-width: 680px) calc(100vw - 64px), min(45vw, 510px)', 'auto', 'lazy');
   }
+  // Keep one input controller. Only the drawing and hit testing change.
+  stage.classList.add('is-flat-ready');
+  document.body.classList.toggle('is-spatial', gridVisible());
+  scene = {
+    draw(layout, view) {
+      const scale = 1 - view.pull * .06;
+      for (const link of links) {
+        const tile = viewForTile(layout, link.dataset.project, view);
+        const width = layout.stepX * scale, height = layout.stepY * scale;
+        const left = layout.width / 2 + (tile.x - view.x - .5) * width + view.driftX;
+        const top = layout.height / 2 + (tile.y - view.y - .5) * height + view.driftY;
+        Object.assign(link.style, {width: width+'px', height: height+'px',
+          transform: 'translate('+left+'px,'+top+'px)'});
+      }
+    },
+    hit(x,y) {
+      const rect = stage.getBoundingClientRect();
+      const link = document.elementFromPoint(x+rect.left,y+rect.top)?.closest('.project');
+      return stage.contains(link) ? link : null;
+    },
+    cellAt() { return null; }
+  };
+  ready = true;
+  refreshLayout();
 }
 
 function clearReturned() {

@@ -28,9 +28,14 @@
           return;
         }
         transition.finished.then(() => {
-          root.dataset.mobArrival = 'settled';
+          if (root.dataset.mobArrival === 'native') root.dataset.mobArrival = 'settled';
         }, () => {
-          root.dataset.mobArrival = 'settled';
+          root.dataset.mobArrival = 'holding';
+          requestAnimationFrame(() => requestAnimationFrame(show));
+        });
+        transition.ready.catch(() => {
+          root.dataset.mobArrival = 'holding';
+          requestAnimationFrame(() => requestAnimationFrame(show));
         });
       }, { once: true });
     }
