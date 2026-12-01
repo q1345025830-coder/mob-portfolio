@@ -107,3 +107,13 @@
 }
 
 [data-case-theme="booth-collection"] { --case-tone: #222431; }
+
+[data-case-theme="mclaren-60"] { --case-tone: #30231b; }
+
+[data-case-theme="volvo-service-skills"] { --case-tone: #182431; }
+
+[data-case-theme="em90-tasting"] { --case-tone:#212723; }
+
+[data-case-theme="neta-europe"] { --case-tone:#2c202b; }
+
+[data-case-theme="realistic-scenes"] { --case-tone:#272b25; }

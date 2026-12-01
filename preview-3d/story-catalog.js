@@ -1,5 +1,10 @@
 window.mobResearch = {
   "cases": {
+"realistic-scenes":{"tone":"#272b25","brand":""},
+"neta-europe":{"tone":"#2c202b","brand":"NETA"},
+"em90-tasting":{"tone":"#212723","brand":"VOLVO"},
+    "volvo-service-skills": {"tone":"#182431","brand":"VOLVO"},
+    "mclaren-60": {"tone":"#30231b","brand":"McLaren"},
     "booth-collection": {"tone":"#222431"},
     "xt5": {
       "tone": "#17232e",
@@ -94,6 +99,11 @@ window.mobResearch = {
     }
   },
   "routes": {
+"realistic-scenes.html":"realistic-scenes",
+"neta-europe.html":"neta-europe",
+"em90-tasting.html":"em90-tasting",
+    "volvo-service-skills.html": "volvo-service-skills",
+    "mclaren-60.html": "mclaren-60",
     "booth-collection.html": "booth-collection",
     "xt5-hummingbird.html": "xt5",
     "chengdu-motor-show.html": "chengdu-motor-show",
