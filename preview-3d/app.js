@@ -39,6 +39,35 @@ history.scrollRestoration = 'manual';
 
 const projectRows = list.querySelector('.project-rows');
 const listLinks = new Map();
+const brandLogos = {
+  CADILLAC: ['cadillac', 'cadillac-crest.svg'],
+  VOLVO: ['volvo', 'volvo-wordmark.svg#dark'],
+  MCLAREN: ['mclaren', 'brand-mclaren.svg'],
+  BUICK: ['buick', 'brand-buick.png'],
+  NETA: ['neta', 'brand-neta.png'],
+  'SAIC-GM': ['saic-gm', 'brand-saic-gm.png'],
+};
+
+function installCardLogo(link, brand) {
+  const meta = link.querySelector('.brand');
+  const content = document.createElement('span');
+  const name = label('brand-name', brand);
+  const projectBrand = brand.toUpperCase();
+  const mark = Object.prototype.hasOwnProperty.call(brandLogos, projectBrand) ? brandLogos[projectBrand] : null;
+  if (mark) {
+    const [key, file] = mark;
+    const logo = document.createElement('img');
+    logo.className = 'corner-logo corner-logo--' + key;
+    logo.alt = '';
+    logo.src = new URL('case-media/' + file, import.meta.url).href;
+    content.append(name, logo);
+  } else {
+    const logo = label('corner-logo corner-logo--mob', 'MOB');
+    logo.setAttribute('aria-hidden', 'true');
+    content.append(name, logo);
+  }
+  meta.replaceChildren(content);
+}
 
 function label(className, text) {
   const span = document.createElement('span');
@@ -55,7 +84,7 @@ function projectArrow() {
 
 for (const link of links) {
   const title = link.querySelector('.name').textContent;
-  const brand = link.querySelector('.brand').textContent;
+  const brand = link.querySelector('.brand').textContent.trim();
   const kind = link.querySelector('.kind').textContent;
   const year = link.querySelector('.year').textContent;
   const id = link.dataset.project;
@@ -70,6 +99,7 @@ for (const link of links) {
   item.append(row);
   projectRows.append(item);
   listLinks.set(id, row);
+  installCardLogo(link, brand);
 }
 list.querySelector('.project-count').textContent = links.length + ' 项';
 

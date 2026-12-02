@@ -633,6 +633,16 @@ body:not(.is-spatial) #work-grid { padding-bottom: 18px; }
 .project-meta .brand-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .project-meta .corner-logo { display: block; width: clamp(23px, 2.2vw, 34px); height: auto; max-width: 100%; filter: brightness(0) invert(.93); }
 .project-meta .corner-logo--volvo { width: clamp(38px, 3.6vw, 67px); }
+.project-meta .corner-logo--mclaren { width: clamp(42px, 4.2vw, 70px); }
+.project-meta .corner-logo--neta { width: clamp(39px, 3.7vw, 61px); }
+.project-meta .corner-logo--saic-gm { width: clamp(22px, 2vw, 32px); }
+.project-meta .corner-logo--buick { width: clamp(16px, 1.55vw, 25px); filter: none; }
+.project-meta .corner-logo--mob {
+  width: auto;
+  font: 800 clamp(10px, 1.03vw, 15px)/1 system-ui, sans-serif;
+  letter-spacing: -.07em;
+  filter: none;
+}
 .project-meta.name > span { font-family: var(--mono), "Microsoft YaHei UI", sans-serif; letter-spacing: -.035em; overflow-wrap: anywhere; }
 .project-meta.kind > span { font-family: var(--mono), "Microsoft YaHei UI", sans-serif; letter-spacing: -.025em; }
 .project-meta.year > span { font-variant-numeric: tabular-nums; }
