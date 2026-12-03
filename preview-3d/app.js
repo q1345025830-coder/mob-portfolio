@@ -1,4 +1,4 @@
-import { clamp, createScene, layoutFor, requestCover, viewForTile } from './surface.js?v=1125-4';
+import { clamp, createScene, layoutFor, requestCover, viewForTile } from './surface.js?v=20261203-mob1';
 
 const stage = document.querySelector('.stage');
 stage.dataset.renderer = 'starting';
@@ -197,8 +197,8 @@ function tick(now) {
   lastFrame = now;
   let moving = false;
   if (!press && !leaving && !reduced.matches) {
-    const fraction = smoothing(4.3, seconds);
-    const next = { x: view.x + velocity.x * fraction / 4.3, y: view.y + velocity.y * fraction / 4.3 };
+    const fraction = smoothing(8.5, seconds);
+    const next = { x: view.x + velocity.x * fraction / 8.5, y: view.y + velocity.y * fraction / 8.5 };
 
     for (const axis of ['x', 'y']) {
       view[axis] = next[axis];
@@ -220,7 +220,7 @@ function tick(now) {
     const epsilon = property === 'pull' ? .002 : .075;
     view[property] = reduced.matches || Math.abs(delta) < epsilon
       ? goals[property]
-      : view[property] + delta * smoothing(12, seconds);
+      : view[property] + delta * smoothing(property === "pull" ? (press?.dragging ? 15 : 8) : 12, seconds);
     moving ||= view[property] !== goals[property];
   }
 
@@ -423,8 +423,8 @@ function endPress(event, release) {
             y: older.y + (first.y - older.y) * fraction };
         }
         const seconds = Math.max(.025, (end.time - first.time) / 1000);
-        velocity.x = clamp((first.x - end.x) / layout.stepX / seconds, -4, 4);
-        velocity.y = clamp((first.y - end.y) / layout.stepY / seconds, -4, 4);
+        velocity.x = clamp((first.x - end.x) / layout.stepX / seconds, -2.8, 2.8);
+        velocity.y = clamp((first.y - end.y) / layout.stepY / seconds, -2.8, 2.8);
       }
     }
   }

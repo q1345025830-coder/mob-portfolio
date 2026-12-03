@@ -13,7 +13,7 @@ if (root.dataset.caseEnter === 'waiting') {
     if (root.dataset.caseEnter === 'waiting') root.dataset.caseEnter = 'ready';
   }));
   const deadline = setTimeout(begin, 420);
-  const hero = document.querySelector('.hero-figure img');
+  const hero = document.querySelector('.edit-stage img, .hero-figure img');
   hero.decode().catch(() => {}).then(() => {
     clearTimeout(deadline);
     begin();
@@ -120,4 +120,3 @@ if ('IntersectionObserver' in window) {
     reveal.observe(copy);
   }
 }
-

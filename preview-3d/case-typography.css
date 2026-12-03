@@ -1,0 +1,62 @@
+/* Shared typography for portfolio detail pages. */
+@font-face {
+  font-family: "MOB Case Mono";
+  src: url("fonts/ibm-plex-mono-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0000-00FF;
+}
+:root {
+  --case-title-type: Arial, "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  --case-reading-type: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  --case-meta-type: "MOB Case Mono", var(--case-reading-type);
+}
+main :is(.hero-title, .detail-title, .case-heading, .case-hero, .project-hero) h1,
+#main :is(.hero-title, .detail-title, .case-heading, .case-hero, .project-hero) h1,
+.case-heading h1 {
+  font-family: var(--case-title-type);
+  font-weight: 700;
+  font-kerning: normal;
+  font-variant-numeric: lining-nums;
+  letter-spacing: -.018em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+:is(.hero-title, .detail-title, .case-heading, .case-hero, .project-hero) h1 span {
+  font-family: inherit;
+  font-variant-numeric: inherit;
+}
+:is(.hero-title, .detail-title, .case-heading, .case-hero, .project-hero) h1 .project-cn {
+  font-family: var(--case-reading-type);
+  font-weight: 600;
+  letter-spacing: normal;
+}
+:is(.hero-meta, .case-meta, .detail-title .discipline, .case-heading .eyebrow) {
+  font-family: var(--case-meta-type);
+  font-weight: 400;
+  font-variant-numeric: lining-nums;
+  letter-spacing: .045em;
+}
+:is(.hero-meta, .case-meta) :is(dd, dt) {
+  font-family: inherit;
+}
+:is(.story-heading, .case-overview, .detail-copy, .case-heading, .case-story) p,
+main figcaption, .case-figure figcaption {
+  font-family: var(--case-reading-type);
+  line-height: 1.65;
+  letter-spacing: normal;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 680px) {
+  :is(.hero-title, .detail-title, .case-heading, .case-hero, .project-hero) h1 {
+    overflow-wrap: anywhere;
+  }
+  :is(.story-heading, .case-overview, .detail-copy, .case-heading, .case-story) p,
+  .case-figure figcaption {
+    font-size: max(14px, 1em);
+  }
+}
+/* Use the available masthead width when a vertical scrollbar is present. */
+html[data-mob-project] body .mob-case-masthead::before {
+  width: 100%;
+}

@@ -1,13 +1,14 @@
 {
-  "version": "2026-12-02.4",
-  "productionBaseline": "947067830ba56a6e3b29a7a407800fc354cf4af6",
+  "version": "2026-12-03.1",
+  "productionBaseline": "fac9cf846490384477c1270c13af722ab8c3b028",
   "projects": 29,
   "originals": 244,
   "references": 32,
-  "motionBuild": "1125-3",
-  "gridBuild": "brand-cover-1",
+  "motionBuild": "20261203-mob1",
+  "gridBuild": "20261203-mob1",
   "caseHeaderBuild": "1125-6",
   "rootEntry": "direct",
   "wordmarkBuild": "1125-8",
-  "entryBuild": "1130-1"
+  "entryBuild": "1130-1",
+  "xt5DetailBuild": "20261203-mob1"
 }

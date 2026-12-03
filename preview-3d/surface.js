@@ -30,7 +30,7 @@ const wrap = (value, count) => ((value % count) + count) % count;
 
 export function layoutFor(width, height, projectIds) {
   const narrow = width <= 680;
-  const stepX = narrow ? Math.max(1, width * .51) : clamp(width * .248, 242, 555);
+  const stepX = narrow ? Math.max(1, width * .66) : clamp(width * .248, 242, 555);
   const stepY = narrow ? Math.max(height * .365, 162) : clamp(height * .365, 217, 410);
   const columns = Math.min(gridColumns, projectIds.length);
   const rows = Math.ceil(projectIds.length / columns);
@@ -40,7 +40,7 @@ export function layoutFor(width, height, projectIds) {
   const rowEdges = Array.from({length: rows+1}, (_, i) => narrow || i <= 1 ? i - 1 : i - .75);
   const periodY = rowEdges.at(-1) - rowEdges[0];
   return {width,height,narrow,stepX,stepY,columns,rows,slots,rowEdges,periodY,
-    homeX:narrow ? .5 : (columns-1)/2,homeY:narrow ? 1 : 0};
+    homeX:0,homeY:narrow ? 1.5 : 1.36};
 }
 
 export function viewForTile(layout, id, view = {x:layout.homeX,y:layout.homeY}) {
@@ -110,7 +110,7 @@ function tileContent(tile, aspect, narrow) {
 
 export function project(x, y, layout, view) {
   const { width, height, narrow, stepX, stepY } = layout;
-  const zoom = 1 / (1 + view.pull * (narrow ? .045 : .145));
+  const zoom = 1 / (1 + view.pull * (narrow ? .085 : .105));
   const dx = (x - view.x * stepX + view.driftX) * zoom;
   const dy = (y - view.y * stepY + view.driftY) * zoom;
   if (narrow) return projectPhone(dx, dy, y - view.y * stepY, layout, zoom);
@@ -611,4 +611,3 @@ export function createScene(stage, links, { onRedraw, onFallback }) {
     },
   };
 }
-
