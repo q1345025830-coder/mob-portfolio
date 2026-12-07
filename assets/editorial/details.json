@@ -1,0 +1,3154 @@
+{
+  "/mob-portfolio/preview-3d/xt5-hummingbird.html": {
+    "number": 1,
+    "title": "XT5蜂鸟部落",
+    "hero": {
+      "key": "stage",
+      "src": "/mob-portfolio/assets/images/xt5/stage-1600.jpg",
+      "href": "/mob-portfolio/assets/images/xt5/stage-2560.jpg",
+      "cap": "XT5 蜂鸟部落三维渲染 — 主舞台与屏幕阵列"
+    },
+    "chapters": [
+      {
+        "title": "舞台与屏阵",
+        "copy": "鸟瞰图中，长条舞台和错高的屏阵分列两侧。",
+        "pictures": [
+          {
+            "key": "aerial-b",
+            "src": "/mob-portfolio/assets/images/xt5/aerial-b-1600.jpg",
+            "href": "/mob-portfolio/assets/images/xt5/aerial-b-2560.jpg",
+            "cap": "整体空间鸟瞰"
+          }
+        ],
+        "layout": "single"
+      },
+      {
+        "title": "错高悬屏",
+        "copy": "矩形屏幕高低错落，屏面之间留有间隔。",
+        "pictures": [
+          {
+            "key": "installation-b",
+            "src": "/mob-portfolio/assets/images/xt5/installation-b-1600.jpg",
+            "href": "/mob-portfolio/assets/images/xt5/installation-b-2560.jpg",
+            "cap": "悬挂屏阵近景"
+          },
+          {
+            "key": "structure",
+            "src": "/mob-portfolio/assets/images/xt5/structure-1600.jpg",
+            "href": "/mob-portfolio/assets/images/xt5/structure-2560.jpg",
+            "cap": "环屏与车身结构"
+          }
+        ],
+        "layout": "spread"
+      },
+      {
+        "title": "山湖背景",
+        "copy": "舞台中央是山湖画面，两侧有独立竖屏。",
+        "pictures": [
+          {
+            "key": "mountains",
+            "src": "/mob-portfolio/assets/images/xt5/mountains-1600.jpg",
+            "href": "/mob-portfolio/assets/images/xt5/mountains-2560.jpg",
+            "cap": "山湖背景舞台"
+          },
+          {
+            "key": "icon",
+            "src": "/mob-portfolio/assets/images/xt5/icon-1600.jpg",
+            "href": "/mob-portfolio/assets/images/xt5/icon-2560.jpg",
+            "cap": "蓝色背景舞台"
+          }
+        ],
+        "layout": "asymmetric",
+        "reference": {
+          "src": "/mob-portfolio/assets/editorial/photos/moraine-lake-1280.jpg",
+          "width": 1280,
+          "height": 888,
+          "alt": "Moraine Lake",
+          "title": "Moraine Lake",
+          "credit": "Mike Boehmer，《Moraine Lake》，未裁切",
+          "source": "https://commons.wikimedia.org/wiki/File:Moraine_Lake.jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        }
+      }
+    ],
+    "archive": [
+      {
+        "key": "stage",
+        "src": "/mob-portfolio/assets/images/xt5/stage-1600.jpg",
+        "href": "/mob-portfolio/assets/images/xt5/stage-2560.jpg",
+        "cap": "XT5 蜂鸟部落三维渲染 — 主舞台与屏幕阵列"
+      },
+      {
+        "key": "mountains",
+        "src": "/mob-portfolio/assets/images/xt5/mountains-768.jpg",
+        "href": "/mob-portfolio/assets/images/xt5/mountains-2560.jpg",
+        "cap": "山湖背景舞台"
+      },
+      {
+        "key": "aerial-b",
+        "src": "/mob-portfolio/assets/images/xt5/aerial-b-768.jpg",
+        "href": "/mob-portfolio/assets/images/xt5/aerial-b-2560.jpg",
+        "cap": "整体空间鸟瞰"
+      },
+      {
+        "key": "plan-a",
+        "src": "/mob-portfolio/assets/images/xt5/plan-a-768.jpg",
+        "href": "/mob-portfolio/assets/images/xt5/plan-a-2560.jpg",
+        "cap": "XT5 蜂鸟部落三维渲染 — 空间顶视"
+      },
+      {
+        "key": "installation-a",
+        "src": "/mob-portfolio/assets/images/xt5/installation-a-768.jpg",
+        "href": "/mob-portfolio/assets/images/xt5/installation-a-2560.jpg",
+        "cap": "XT5 蜂鸟部落三维渲染 — 悬挂屏幕装置 · 视角一"
+      },
+      {
+        "key": "installation-b",
+        "src": "/mob-portfolio/assets/images/xt5/installation-b-768.jpg",
+        "href": "/mob-portfolio/assets/images/xt5/installation-b-2560.jpg",
+        "cap": "悬挂屏阵近景"
+      },
+      {
+        "key": "structure",
+        "src": "/mob-portfolio/assets/images/xt5/structure-768.jpg",
+        "href": "/mob-portfolio/assets/images/xt5/structure-2560.jpg",
+        "cap": "环屏与车身结构"
+      },
+      {
+        "key": "icon",
+        "src": "/mob-portfolio/assets/images/xt5/icon-768.jpg",
+        "href": "/mob-portfolio/assets/images/xt5/icon-2560.jpg",
+        "cap": "蓝色背景舞台"
+      },
+      {
+        "key": "forest",
+        "src": "/mob-portfolio/assets/images/xt5/forest-768.jpg",
+        "href": "/mob-portfolio/assets/images/xt5/forest-2560.jpg",
+        "cap": "XT5 蜂鸟部落三维渲染 — 森林背景舞台"
+      },
+      {
+        "key": "desert",
+        "src": "/mob-portfolio/assets/images/xt5/desert-768.jpg",
+        "href": "/mob-portfolio/assets/images/xt5/desert-2560.jpg",
+        "cap": "XT5 蜂鸟部落三维渲染 — 沙漠背景舞台"
+      },
+      {
+        "key": "snow",
+        "src": "/mob-portfolio/assets/images/xt5/snow-768.jpg",
+        "href": "/mob-portfolio/assets/images/xt5/snow-2560.jpg",
+        "cap": "XT5 蜂鸟部落三维渲染 — 雪地背景舞台"
+      },
+      {
+        "key": "aerial-a",
+        "src": "/mob-portfolio/assets/images/xt5/aerial-a-768.jpg",
+        "href": "/mob-portfolio/assets/images/xt5/aerial-a-2560.jpg",
+        "cap": "XT5 蜂鸟部落三维渲染 — 整体空间鸟瞰 · 另一视角"
+      },
+      {
+        "key": "plan-b",
+        "src": "/mob-portfolio/assets/images/xt5/plan-b-768.jpg",
+        "href": "/mob-portfolio/assets/images/xt5/plan-b-2560.jpg",
+        "cap": "XT5 蜂鸟部落三维渲染 — 空间顶视 · 另一画面"
+      },
+      {
+        "key": "stage-arrival",
+        "src": "/mob-portfolio/assets/images/xt5/stage-arrival-768.jpg",
+        "href": "/mob-portfolio/assets/images/xt5/stage-arrival-2560.jpg",
+        "cap": "XT5 蜂鸟部落三维渲染 — 舞台纵深与人物效果"
+      },
+      {
+        "key": "stage-portrait",
+        "src": "/mob-portfolio/assets/images/xt5/stage-portrait-768.jpg",
+        "href": "/mob-portfolio/assets/images/xt5/stage-portrait-2560.jpg",
+        "cap": "XT5 蜂鸟部落三维渲染 — 舞台人物及屏幕画面"
+      },
+      {
+        "key": "group",
+        "src": "/mob-portfolio/assets/images/xt5/group-768.jpg",
+        "href": "/mob-portfolio/assets/images/xt5/group-2560.jpg",
+        "cap": "XT5 蜂鸟部落三维渲染 — 舞台合影效果"
+      },
+      {
+        "key": "tvc",
+        "src": "/mob-portfolio/assets/images/xt5/tvc-768.jpg",
+        "href": "/mob-portfolio/assets/images/xt5/tvc-2560.jpg",
+        "cap": "XT5 蜂鸟部落三维渲染 — 横向屏幕舞台画面"
+      },
+      {
+        "key": "exterior",
+        "src": "/mob-portfolio/assets/images/xt5/exterior-768.jpg",
+        "href": "/mob-portfolio/assets/images/xt5/exterior-2560.jpg",
+        "cap": "XT5 蜂鸟部落三维渲染 — 建筑外场与车辆陈列"
+      }
+    ]
+  },
+  "/mob-portfolio/preview-3d/local-cases/chengdu-motor-show.html": {
+    "number": 2,
+    "title": "成都车展发布会与科技专场",
+    "hero": {
+      "key": "03",
+      "src": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/03-1280.webp",
+      "href": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/03.jpg",
+      "cap": "发布会舞台"
+    },
+    "chapters": [
+      {
+        "title": "暖色舞台",
+        "copy": "宽幅画面横贯舞台，暖色灯束落在台前。",
+        "pictures": [
+          {
+            "key": "04",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/04-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/04.jpg",
+            "cap": "暖色舞台正视"
+          },
+          {
+            "key": "05",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/05-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/05.jpg",
+            "cap": "暖色舞台变化"
+          }
+        ],
+        "layout": "asymmetric"
+      },
+      {
+        "title": "蓝色舞台",
+        "copy": "横向屏幕分为多个画面，台前地面映出蓝光。",
+        "pictures": [
+          {
+            "key": "08",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/08-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/08.jpg",
+            "cap": "蓝色舞台正视"
+          },
+          {
+            "key": "09",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/09-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/09.jpg",
+            "cap": "蓝色舞台变化"
+          }
+        ],
+        "layout": "spread",
+        "reference": {
+          "src": "/mob-portfolio/assets/editorial/photos/stage-2021.jpg",
+          "title": "宽屏与头顶灯阵",
+          "alt": "蓝色灯阵下横向排开的会议舞台屏面",
+          "credit": "Piaras Ó Mídheach / Web Summit / Sportsfile，未裁切",
+          "source": "https://commons.wikimedia.org/wiki/File:2021_-_Centre_Stage_PO1_1792_(51653751507).jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "pair": "从斜侧方仍能看清横向排开的屏面和上方成组的灯阵。",
+          "width": 960,
+          "height": 640
+        }
+      }
+    ],
+    "archive": [
+      {
+        "key": "03",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/03-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/03.jpg",
+        "cap": "发布会舞台"
+      },
+      {
+        "key": "04",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/04-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/04.jpg",
+        "cap": "暖色舞台正视"
+      },
+      {
+        "key": "05",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/05-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/05.jpg",
+        "cap": "暖色舞台变化"
+      },
+      {
+        "key": "01",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/01-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/01.png",
+        "cap": "展区主视觉"
+      },
+      {
+        "key": "02",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/02-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/02.png",
+        "cap": "展车区"
+      },
+      {
+        "key": "08",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/08-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/08.jpg",
+        "cap": "蓝色舞台正视"
+      },
+      {
+        "key": "07",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/07-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/07.jpg",
+        "cap": "科技专场全景"
+      },
+      {
+        "key": "09",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/09-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/09.jpg",
+        "cap": "蓝色舞台变化"
+      },
+      {
+        "key": "06",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/06-480.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/chengdu-motor-show/06.jpg",
+        "cap": "橙色主屏居中承载发布会主题，横向衔接两侧立屏。"
+      }
+    ]
+  },
+  "/mob-portfolio/review/index.html#case/phev": {
+    "number": 3,
+    "title": "XT5 PHEV 展厅陈列",
+    "hero": {
+      "key": "phev-1",
+      "src": "/mob-portfolio/review/media/phev-1-480.webp",
+      "href": "/mob-portfolio/review/media/phev-1-480.webp",
+      "cap": "展厅陈列主视觉"
+    },
+    "chapters": [
+      {
+        "title": "车侧与框架",
+        "copy": "深色框架围着展车，青色灯带分布在框架和地台上。",
+        "pictures": [
+          {
+            "key": "phev-3",
+            "src": "/mob-portfolio/review/media/phev-3-480.webp",
+            "href": "/mob-portfolio/review/media/phev-3-480.webp",
+            "cap": "展车侧前方视图"
+          }
+        ],
+        "layout": "single"
+      },
+      {
+        "title": "车头正视",
+        "pictures": [
+          {
+            "key": "phev-4",
+            "src": "/mob-portfolio/review/media/phev-4-480.webp",
+            "href": "/mob-portfolio/review/media/phev-4-480.webp",
+            "cap": "展车正视"
+          }
+        ],
+        "layout": "single"
+      }
+    ],
+    "archive": [
+      {
+        "key": "phev-1",
+        "src": "/mob-portfolio/review/media/phev-1-480.webp",
+        "href": "/mob-portfolio/review/media/phev-1-480.webp",
+        "cap": "展厅陈列主视觉"
+      },
+      {
+        "key": "phev-3",
+        "src": "/mob-portfolio/review/media/phev-3-480.webp",
+        "href": "/mob-portfolio/review/media/phev-3-480.webp",
+        "cap": "展车侧前方视图"
+      },
+      {
+        "key": "phev-4",
+        "src": "/mob-portfolio/review/media/phev-4-480.webp",
+        "href": "/mob-portfolio/review/media/phev-4-480.webp",
+        "cap": "展车正视"
+      },
+      {
+        "key": "phev-2",
+        "src": "/mob-portfolio/review/media/phev-2-480.webp",
+        "href": "/mob-portfolio/review/media/phev-2-480.webp",
+        "cap": "展架正面"
+      }
+    ]
+  },
+  "/mob-portfolio/preview-3d/local-cases/service-skills-competition.html": {
+    "number": 4,
+    "title": "售后服务技能大赛",
+    "hero": {
+      "key": "main-stage",
+      "src": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/main-stage-1280.webp",
+      "href": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/main-stage.png",
+      "cap": "大会舞台正面↗"
+    },
+    "chapters": [
+      {
+        "title": "会场俯视",
+        "copy": "成排座席朝向舞台，舞台两侧各有一块屏幕。",
+        "pictures": [
+          {
+            "key": "venue-overview",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/venue-overview-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/venue-overview.jpg",
+            "cap": "会场俯视"
+          },
+          {
+            "key": "audience",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/audience-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/audience.jpg",
+            "cap": "会场座席"
+          }
+        ],
+        "layout": "asymmetric"
+      },
+      {
+        "title": "舞台屏幕",
+        "copy": "中央屏幕两侧是带有品牌字样的深色背景面。",
+        "pictures": [
+          {
+            "key": "stage-screen",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/stage-screen-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/stage-screen.png",
+            "cap": "舞台正视"
+          },
+          {
+            "key": "stage-side",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/stage-side-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/stage-side.jpg",
+            "cap": "舞台侧视"
+          }
+        ],
+        "layout": "spread",
+        "reference": {
+          "src": "/mob-portfolio/assets/editorial/photos/web-summit-stage.jpg",
+          "title": "Web Summit 主舞台的屏幕分区",
+          "alt": "中央步道、左右座席与前方横向展开的多块屏幕",
+          "credit": "Seb Daly / Web Summit / Sportsfile，未裁切",
+          "source": "https://commons.wikimedia.org/wiki/File:Web_Summit_2018_-_Centre_Stage,_Day_1_-November_6_SD4_5777_(45752307461).jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "pair": "从座席朝正面看，屏幕与两侧背景都沿舞台横向展开。",
+          "width": 960,
+          "height": 639
+        }
+      }
+    ],
+    "archive": [
+      {
+        "key": "main-stage",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/main-stage-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/main-stage.png",
+        "cap": "大会舞台正面"
+      },
+      {
+        "key": "stage-side",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/stage-side-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/stage-side.jpg",
+        "cap": "舞台侧视"
+      },
+      {
+        "key": "stage-screen",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/stage-screen-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/stage-screen.png",
+        "cap": "舞台正视"
+      },
+      {
+        "key": "service-screen",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/service-screen-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/service-screen.jpg",
+        "cap": "舞台屏幕画面"
+      },
+      {
+        "key": "buick-stage",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/buick-stage-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/buick-stage.jpg",
+        "cap": "别克主题舞台"
+      },
+      {
+        "key": "venue-overview",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/venue-overview-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/venue-overview.jpg",
+        "cap": "会场俯视"
+      },
+      {
+        "key": "banquet-overview",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/banquet-overview-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/banquet-overview.jpg",
+        "cap": "宴会布置鸟瞰"
+      },
+      {
+        "key": "banquet-stage",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/banquet-stage-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/service-skills-competition/banquet-stage.jpg",
+        "cap": "宴会视角与舞台"
+      }
+    ]
+  },
+  "/mob-portfolio/volvo-xc70-exhibition.html": {
+    "number": 5,
+    "title": "VOLVO XC70商展",
+    "hero": {
+      "key": "01",
+      "src": "/mob-portfolio/assets/images/volvo-xc70-exhibition/01-1600.jpg",
+      "href": "/mob-portfolio/assets/images/volvo-xc70-exhibition/01-1600.jpg",
+      "cap": "双车展区主视觉 放大图片"
+    },
+    "chapters": [
+      {
+        "title": "展台轮廓",
+        "copy": "两个展台沿边缘采用圆弧轮廓，车辆与绿植分布在不同位置。",
+        "pictures": [
+          {
+            "key": "05",
+            "src": "/mob-portfolio/assets/images/volvo-xc70-exhibition/05-1600.jpg",
+            "href": "/mob-portfolio/assets/images/volvo-xc70-exhibition/05-1600.jpg",
+            "cap": "XC70 展台视图一"
+          },
+          {
+            "key": "02",
+            "src": "/mob-portfolio/assets/images/volvo-xc70-exhibition/02-1600.jpg",
+            "href": "/mob-portfolio/assets/images/volvo-xc70-exhibition/02-1600.jpg",
+            "cap": "XC70 展台视图二"
+          }
+        ],
+        "layout": "asymmetric"
+      },
+      {
+        "title": "竖向展陈",
+        "pictures": [
+          {
+            "key": "04",
+            "src": "/mob-portfolio/assets/images/volvo-xc70-exhibition/04-1600.jpg",
+            "href": "/mob-portfolio/assets/images/volvo-xc70-exhibition/04-1600.jpg",
+            "cap": "竖向展陈与车头"
+          },
+          {
+            "key": "07",
+            "src": "/mob-portfolio/assets/images/volvo-xc70-exhibition/07-1600.jpg",
+            "href": "/mob-portfolio/assets/images/volvo-xc70-exhibition/07-1600.jpg",
+            "cap": "竖向展陈与车侧"
+          }
+        ],
+        "layout": "spread"
+      },
+      {
+        "title": "车侧与车型字样",
+        "copy": "立体 XC70 字样置于车辆侧前方。",
+        "pictures": [
+          {
+            "key": "03",
+            "src": "/mob-portfolio/assets/images/volvo-xc70-exhibition/03-1600.jpg",
+            "href": "/mob-portfolio/assets/images/volvo-xc70-exhibition/03-1600.jpg",
+            "cap": "车侧与车型字样一"
+          },
+          {
+            "key": "06",
+            "src": "/mob-portfolio/assets/images/volvo-xc70-exhibition/06-1600.jpg",
+            "href": "/mob-portfolio/assets/images/volvo-xc70-exhibition/06-1600.jpg",
+            "cap": "车侧与车型字样二"
+          }
+        ],
+        "layout": "asymmetric"
+      }
+    ],
+    "archive": [
+      {
+        "key": "01",
+        "src": "/mob-portfolio/assets/images/volvo-xc70-exhibition/01-1600.jpg",
+        "href": "/mob-portfolio/assets/images/volvo-xc70-exhibition/01-1600.jpg",
+        "cap": "双车展区主视觉"
+      },
+      {
+        "key": "05",
+        "src": "/mob-portfolio/assets/images/volvo-xc70-exhibition/05-1600.jpg",
+        "href": "/mob-portfolio/assets/images/volvo-xc70-exhibition/05-1600.jpg",
+        "cap": "XC70 展台视图一"
+      },
+      {
+        "key": "02",
+        "src": "/mob-portfolio/assets/images/volvo-xc70-exhibition/02-1600.jpg",
+        "href": "/mob-portfolio/assets/images/volvo-xc70-exhibition/02-1600.jpg",
+        "cap": "XC70 展台视图二"
+      },
+      {
+        "key": "04",
+        "src": "/mob-portfolio/assets/images/volvo-xc70-exhibition/04-1600.jpg",
+        "href": "/mob-portfolio/assets/images/volvo-xc70-exhibition/04-1600.jpg",
+        "cap": "竖向展陈与车头"
+      },
+      {
+        "key": "07",
+        "src": "/mob-portfolio/assets/images/volvo-xc70-exhibition/07-1600.jpg",
+        "href": "/mob-portfolio/assets/images/volvo-xc70-exhibition/07-1600.jpg",
+        "cap": "竖向展陈与车侧"
+      },
+      {
+        "key": "03",
+        "src": "/mob-portfolio/assets/images/volvo-xc70-exhibition/03-1600.jpg",
+        "href": "/mob-portfolio/assets/images/volvo-xc70-exhibition/03-1600.jpg",
+        "cap": "车侧与车型字样一"
+      },
+      {
+        "key": "06",
+        "src": "/mob-portfolio/assets/images/volvo-xc70-exhibition/06-1600.jpg",
+        "href": "/mob-portfolio/assets/images/volvo-xc70-exhibition/06-1600.jpg",
+        "cap": "车侧与车型字样二"
+      }
+    ]
+  },
+  "/mob-portfolio/review/index.html#case/new-year": {
+    "number": 7,
+    "title": "凯迪拉克新年道具",
+    "hero": {
+      "key": "new-year-1",
+      "src": "/mob-portfolio/review/media/new-year-1-480.webp",
+      "href": "/mob-portfolio/review/media/new-year-1-480.webp",
+      "cap": "旋转木马陈列"
+    },
+    "chapters": [
+      {
+        "title": "红色圆形摆件",
+        "copy": "悬挂件分布在红色圆框下，白色条状构件位于中间。",
+        "pictures": [
+          {
+            "key": "new-year-2",
+            "src": "/mob-portfolio/review/media/new-year-2-480.webp",
+            "href": "/mob-portfolio/review/media/new-year-2-480.webp",
+            "cap": "红色圆形摆件"
+          }
+        ],
+        "layout": "single"
+      },
+      {
+        "title": "展车旁的摆件",
+        "pictures": [
+          {
+            "key": "new-year-3",
+            "src": "/mob-portfolio/review/media/new-year-3-480.webp",
+            "href": "/mob-portfolio/review/media/new-year-3-480.webp",
+            "cap": "展车旁的红色摆件"
+          }
+        ],
+        "layout": "single"
+      }
+    ],
+    "archive": [
+      {
+        "key": "new-year-1",
+        "src": "/mob-portfolio/review/media/new-year-1-480.webp",
+        "href": "/mob-portfolio/review/media/new-year-1-480.webp",
+        "cap": "旋转木马陈列"
+      },
+      {
+        "key": "new-year-3",
+        "src": "/mob-portfolio/review/media/new-year-3-480.webp",
+        "href": "/mob-portfolio/review/media/new-year-3-480.webp",
+        "cap": "展车旁的红色摆件"
+      },
+      {
+        "key": "new-year-2",
+        "src": "/mob-portfolio/review/media/new-year-2-480.webp",
+        "href": "/mob-portfolio/review/media/new-year-2-480.webp",
+        "cap": "红色圆形摆件"
+      }
+    ]
+  },
+  "/mob-portfolio/cadillac-mobile-showroom-2026.html": {
+    "number": 8,
+    "title": "2026移动展厅",
+    "hero": {
+      "key": "angle-left",
+      "src": "/mob-portfolio/assets/images/mobile-showroom/angle-left-1600.jpg",
+      "href": "/mob-portfolio/assets/images/mobile-showroom/angle-left-1600.jpg",
+      "cap": "整体空间 · 左侧视角 放大图片"
+    },
+    "chapters": [
+      {
+        "title": "展厅布局",
+        "copy": "俯视图中，车辆分排摆放，桌椅集中于一端。",
+        "pictures": [
+          {
+            "key": "plan",
+            "src": "/mob-portfolio/assets/images/mobile-showroom/plan-1600.jpg",
+            "href": "/mob-portfolio/assets/images/mobile-showroom/plan-1600.jpg",
+            "cap": "展厅俯视"
+          },
+          {
+            "key": "stage-layout",
+            "src": "/mob-portfolio/assets/images/mobile-showroom/stage-layout-1600.jpg",
+            "href": "/mob-portfolio/assets/images/mobile-showroom/stage-layout-1600.jpg",
+            "cap": "展厅外观与车辆"
+          }
+        ],
+        "layout": "asymmetric"
+      },
+      {
+        "title": "展车背景",
+        "copy": "两张展车图都以高幅山景画面为背景。",
+        "pictures": [
+          {
+            "key": "vehicle-gray",
+            "src": "/mob-portfolio/assets/images/mobile-showroom/vehicle-gray-1600.jpg",
+            "href": "/mob-portfolio/assets/images/mobile-showroom/vehicle-gray-1600.jpg",
+            "cap": "灰色车辆"
+          },
+          {
+            "key": "vehicle-blue",
+            "src": "/mob-portfolio/assets/images/mobile-showroom/vehicle-blue-1600.jpg",
+            "href": "/mob-portfolio/assets/images/mobile-showroom/vehicle-blue-1600.jpg",
+            "cap": "蓝色车辆"
+          }
+        ],
+        "layout": "spread"
+      },
+      {
+        "title": "桌椅与横屏",
+        "copy": "蓝色座椅围着白色圆桌，横向屏幕贴墙布置。",
+        "pictures": [
+          {
+            "key": "lounge-wide",
+            "src": "/mob-portfolio/assets/images/mobile-showroom/lounge-wide-1600.jpg",
+            "href": "/mob-portfolio/assets/images/mobile-showroom/lounge-wide-1600.jpg",
+            "cap": "桌椅排列"
+          },
+          {
+            "key": "lounge-screen",
+            "src": "/mob-portfolio/assets/images/mobile-showroom/lounge-screen-1600.jpg",
+            "href": "/mob-portfolio/assets/images/mobile-showroom/lounge-screen-1600.jpg",
+            "cap": "墙面横屏"
+          }
+        ],
+        "layout": "asymmetric"
+      }
+    ],
+    "archive": [
+      {
+        "key": "angle-left",
+        "src": "/mob-portfolio/assets/images/mobile-showroom/angle-left-1600.jpg",
+        "href": "/mob-portfolio/assets/images/mobile-showroom/angle-left-1600.jpg",
+        "cap": "整体空间 · 左侧视角"
+      },
+      {
+        "key": "overall-b",
+        "src": "/mob-portfolio/assets/images/mobile-showroom/overall-b-1600.jpg",
+        "href": "/mob-portfolio/assets/images/mobile-showroom/overall-b-1600.jpg",
+        "cap": "整体空间 · 正面"
+      },
+      {
+        "key": "entry-display",
+        "src": "/mob-portfolio/assets/images/mobile-showroom/entry-display-1600.jpg",
+        "href": "/mob-portfolio/assets/images/mobile-showroom/entry-display-1600.jpg",
+        "cap": "入口与车辆展示"
+      },
+      {
+        "key": "lounge-wide",
+        "src": "/mob-portfolio/assets/images/mobile-showroom/lounge-wide-1600.jpg",
+        "href": "/mob-portfolio/assets/images/mobile-showroom/lounge-wide-1600.jpg",
+        "cap": "桌椅排列"
+      },
+      {
+        "key": "lounge-details",
+        "src": "/mob-portfolio/assets/images/mobile-showroom/lounge-details-1600.jpg",
+        "href": "/mob-portfolio/assets/images/mobile-showroom/lounge-details-1600.jpg",
+        "cap": "洽谈区陈设"
+      },
+      {
+        "key": "plan",
+        "src": "/mob-portfolio/assets/images/mobile-showroom/plan-1600.jpg",
+        "href": "/mob-portfolio/assets/images/mobile-showroom/plan-1600.jpg",
+        "cap": "展厅俯视"
+      },
+      {
+        "key": "angle-right",
+        "src": "/mob-portfolio/assets/images/mobile-showroom/angle-right-1600.jpg",
+        "href": "/mob-portfolio/assets/images/mobile-showroom/angle-right-1600.jpg",
+        "cap": "整体空间 · 右侧视角"
+      },
+      {
+        "key": "stage-layout",
+        "src": "/mob-portfolio/assets/images/mobile-showroom/stage-layout-1600.jpg",
+        "href": "/mob-portfolio/assets/images/mobile-showroom/stage-layout-1600.jpg",
+        "cap": "展厅外观与车辆"
+      },
+      {
+        "key": "vehicle-blue-high",
+        "src": "/mob-portfolio/assets/images/mobile-showroom/vehicle-blue-high-1600.jpg",
+        "href": "/mob-portfolio/assets/images/mobile-showroom/vehicle-blue-high-1600.jpg",
+        "cap": "车辆展示 · 高位视角"
+      },
+      {
+        "key": "vehicle-blue",
+        "src": "/mob-portfolio/assets/images/mobile-showroom/vehicle-blue-1600.jpg",
+        "href": "/mob-portfolio/assets/images/mobile-showroom/vehicle-blue-1600.jpg",
+        "cap": "蓝色车辆"
+      },
+      {
+        "key": "vehicle-gray",
+        "src": "/mob-portfolio/assets/images/mobile-showroom/vehicle-gray-1600.jpg",
+        "href": "/mob-portfolio/assets/images/mobile-showroom/vehicle-gray-1600.jpg",
+        "cap": "灰色车辆"
+      },
+      {
+        "key": "lounge-screen",
+        "src": "/mob-portfolio/assets/images/mobile-showroom/lounge-screen-1600.jpg",
+        "href": "/mob-portfolio/assets/images/mobile-showroom/lounge-screen-1600.jpg",
+        "cap": "墙面横屏"
+      },
+      {
+        "key": "hospitality",
+        "src": "/mob-portfolio/assets/images/mobile-showroom/hospitality-1600.jpg",
+        "href": "/mob-portfolio/assets/images/mobile-showroom/hospitality-1600.jpg",
+        "cap": "洽谈区接待陈设"
+      }
+    ]
+  },
+  "/mob-portfolio/ct5-f1-track-drive.html": {
+    "number": 9,
+    "title": "CT5 F1赛道试驾活动",
+    "hero": {
+      "key": "01",
+      "src": "/mob-portfolio/assets/images/ct5-f1-track-drive/01-1600.jpg",
+      "href": "/mob-portfolio/assets/images/ct5-f1-track-drive/01-1600.jpg",
+      "cap": "赛道活动主视觉 放大图片"
+    },
+    "chapters": [
+      {
+        "title": "试驾活动外景",
+        "copy": "展车置于红黑门架之间，一侧是方格旗和叠放轮胎。",
+        "pictures": [
+          {
+            "key": "07",
+            "src": "/mob-portfolio/assets/images/ct5-f1-track-drive/07-1600.jpg",
+            "href": "/mob-portfolio/assets/images/ct5-f1-track-drive/07-1600.jpg",
+            "cap": "红黑门架与展车"
+          },
+          {
+            "key": "04",
+            "src": "/mob-portfolio/assets/images/ct5-f1-track-drive/04-1600.jpg",
+            "href": "/mob-portfolio/assets/images/ct5-f1-track-drive/04-1600.jpg",
+            "cap": "品牌字墙"
+          }
+        ],
+        "layout": "asymmetric",
+        "reference": {
+          "src": "/mob-portfolio/assets/editorial/photos/race-suzuka.jpg",
+          "title": "铃鹿赛道的起跑门架",
+          "alt": "赛道上方的白色横梁与中央悬挂的起跑灯",
+          "credit": "BWard 1997，未裁切",
+          "source": "https://commons.wikimedia.org/wiki/File:Suzuka_Circuit_Frontstretch_Lights_21-09-2024.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "pair": "从斜侧面能看清横梁跨过赛道，起跑灯挂在横梁下方。",
+          "width": 960,
+          "height": 602
+        }
+      },
+      {
+        "title": "室内场景",
+        "pictures": [
+          {
+            "key": "10",
+            "src": "/mob-portfolio/assets/images/ct5-f1-track-drive/10-1600.jpg",
+            "href": "/mob-portfolio/assets/images/ct5-f1-track-drive/10-1600.jpg",
+            "cap": "红色座椅场景"
+          },
+          {
+            "key": "06",
+            "src": "/mob-portfolio/assets/images/ct5-f1-track-drive/06-1600.jpg",
+            "href": "/mob-portfolio/assets/images/ct5-f1-track-drive/06-1600.jpg",
+            "cap": "室内排椅场景"
+          }
+        ],
+        "layout": "spread"
+      },
+      {
+        "title": "座席排列",
+        "copy": "俯视图中，白色座椅成排分布，中央留有间隔。",
+        "pictures": [
+          {
+            "key": "02",
+            "src": "/mob-portfolio/assets/images/ct5-f1-track-drive/02-1600.jpg",
+            "href": "/mob-portfolio/assets/images/ct5-f1-track-drive/02-1600.jpg",
+            "cap": "座席俯视"
+          },
+          {
+            "key": "09",
+            "src": "/mob-portfolio/assets/images/ct5-f1-track-drive/09-1600.jpg",
+            "href": "/mob-portfolio/assets/images/ct5-f1-track-drive/09-1600.jpg",
+            "cap": "座席室内视图"
+          }
+        ],
+        "layout": "asymmetric"
+      }
+    ],
+    "archive": [
+      {
+        "key": "01",
+        "src": "/mob-portfolio/assets/images/ct5-f1-track-drive/01-1600.jpg",
+        "href": "/mob-portfolio/assets/images/ct5-f1-track-drive/01-1600.jpg",
+        "cap": "赛道活动主视觉"
+      },
+      {
+        "key": "03",
+        "src": "/mob-portfolio/assets/images/ct5-f1-track-drive/03-1600.jpg",
+        "href": "/mob-portfolio/assets/images/ct5-f1-track-drive/03-1600.jpg",
+        "cap": "P房入口"
+      },
+      {
+        "key": "05",
+        "src": "/mob-portfolio/assets/images/ct5-f1-track-drive/05-1600.jpg",
+        "href": "/mob-portfolio/assets/images/ct5-f1-track-drive/05-1600.jpg",
+        "cap": "P房展陈"
+      },
+      {
+        "key": "10",
+        "src": "/mob-portfolio/assets/images/ct5-f1-track-drive/10-1600.jpg",
+        "href": "/mob-portfolio/assets/images/ct5-f1-track-drive/10-1600.jpg",
+        "cap": "红色座椅场景"
+      },
+      {
+        "key": "06",
+        "src": "/mob-portfolio/assets/images/ct5-f1-track-drive/06-1600.jpg",
+        "href": "/mob-portfolio/assets/images/ct5-f1-track-drive/06-1600.jpg",
+        "cap": "室内排椅场景"
+      },
+      {
+        "key": "07",
+        "src": "/mob-portfolio/assets/images/ct5-f1-track-drive/07-1600.jpg",
+        "href": "/mob-portfolio/assets/images/ct5-f1-track-drive/07-1600.jpg",
+        "cap": "红黑门架与展车"
+      },
+      {
+        "key": "04",
+        "src": "/mob-portfolio/assets/images/ct5-f1-track-drive/04-1600.jpg",
+        "href": "/mob-portfolio/assets/images/ct5-f1-track-drive/04-1600.jpg",
+        "cap": "品牌字墙"
+      },
+      {
+        "key": "02",
+        "src": "/mob-portfolio/assets/images/ct5-f1-track-drive/02-1600.jpg",
+        "href": "/mob-portfolio/assets/images/ct5-f1-track-drive/02-1600.jpg",
+        "cap": "座席俯视"
+      },
+      {
+        "key": "09",
+        "src": "/mob-portfolio/assets/images/ct5-f1-track-drive/09-1600.jpg",
+        "href": "/mob-portfolio/assets/images/ct5-f1-track-drive/09-1600.jpg",
+        "cap": "座席室内视图"
+      }
+    ]
+  },
+  "/mob-portfolio/preview-3d/cadillac-xt5-retail.html": {
+    "number": 10,
+    "title": "凯迪拉克 3 区 XT5 外展",
+    "hero": {
+      "key": "retail-1",
+      "src": "/mob-portfolio/review/media/retail-1-1600.webp",
+      "href": "/mob-portfolio/review/media/retail-1.jpg",
+      "cap": "商场中庭与展台场景合成 · 方案预览"
+    },
+    "chapters": [
+      {
+        "title": "车辆与方形底台",
+        "copy": "车位于底台中央，台面边缘设有立柱和小型构件。",
+        "pictures": [
+          {
+            "key": "jun-plan",
+            "src": "/mob-portfolio/preview-3d/case-media/retail/jun-plan-480.webp",
+            "href": "/mob-portfolio/preview-3d/case-media/retail/jun-plan.jpg",
+            "cap": "展台俯视"
+          },
+          {
+            "key": "jun-front",
+            "src": "/mob-portfolio/preview-3d/case-media/retail/jun-front-480.webp",
+            "href": "/mob-portfolio/preview-3d/case-media/retail/jun-front.jpg",
+            "cap": "展台正视"
+          }
+        ],
+        "layout": "asymmetric"
+      },
+      {
+        "title": "红色车辆展陈",
+        "copy": "红车与白色底台形成对比，黑色立柱沿台边分布。",
+        "pictures": [
+          {
+            "key": "retail-4",
+            "src": "/mob-portfolio/review/media/retail-4-1600.webp",
+            "href": "/mob-portfolio/review/media/retail-4.jpg",
+            "cap": "红色车辆展陈一"
+          },
+          {
+            "key": "retail-3",
+            "src": "/mob-portfolio/review/media/retail-3-1600.webp",
+            "href": "/mob-portfolio/review/media/retail-3.jpg",
+            "cap": "红色车辆展陈二"
+          }
+        ],
+        "layout": "spread"
+      },
+      {
+        "title": "车辆与背板",
+        "pictures": [
+          {
+            "key": "sep-front-left",
+            "src": "/mob-portfolio/preview-3d/case-media/retail/sep-front-left-480.webp",
+            "href": "/mob-portfolio/preview-3d/case-media/retail/sep-front-left.jpg",
+            "cap": "带背板的展台"
+          },
+          {
+            "key": "sep-reception",
+            "src": "/mob-portfolio/preview-3d/case-media/retail/sep-reception-480.webp",
+            "href": "/mob-portfolio/preview-3d/case-media/retail/sep-reception.jpg",
+            "cap": "展台及白色高台"
+          }
+        ],
+        "layout": "asymmetric"
+      }
+    ],
+    "archive": [
+      {
+        "key": "retail-1",
+        "src": "/mob-portfolio/review/media/retail-1-1600.webp",
+        "href": "/mob-portfolio/review/media/retail-1.jpg",
+        "cap": "商场中庭与展台场景合成 · 方案预览"
+      },
+      {
+        "key": "retail-3",
+        "src": "/mob-portfolio/review/media/retail-3-1600.webp",
+        "href": "/mob-portfolio/review/media/retail-3.jpg",
+        "cap": "红色车辆展陈二"
+      },
+      {
+        "key": "retail-4",
+        "src": "/mob-portfolio/review/media/retail-4-1600.webp",
+        "href": "/mob-portfolio/review/media/retail-4.jpg",
+        "cap": "红色车辆展陈一"
+      },
+      {
+        "key": "rear-panel",
+        "src": "/mob-portfolio/preview-3d/case-media/retail/rear-panel-1440.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/retail/rear-panel.jpg",
+        "cap": "9 月背板方案 · 侧后方案渲染 · 9 月版本"
+      },
+      {
+        "key": "sep-reception",
+        "src": "/mob-portfolio/preview-3d/case-media/retail/sep-reception-480.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/retail/sep-reception.jpg",
+        "cap": "展台及白色高台"
+      },
+      {
+        "key": "sep-front-left",
+        "src": "/mob-portfolio/preview-3d/case-media/retail/sep-front-left-480.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/retail/sep-front-left.jpg",
+        "cap": "带背板的展台"
+      },
+      {
+        "key": "jun-site",
+        "src": "/mob-portfolio/preview-3d/case-media/retail/jun-site-480.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/retail/jun-site.jpg",
+        "cap": "商场走廊合成"
+      },
+      {
+        "key": "jun-front",
+        "src": "/mob-portfolio/preview-3d/case-media/retail/jun-front-480.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/retail/jun-front.jpg",
+        "cap": "展台正视"
+      },
+      {
+        "key": "jun-reception",
+        "src": "/mob-portfolio/preview-3d/case-media/retail/jun-reception-480.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/retail/jun-reception.jpg",
+        "cap": "接待台与展车"
+      },
+      {
+        "key": "jun-rear",
+        "src": "/mob-portfolio/preview-3d/case-media/retail/jun-rear-480.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/retail/jun-rear.jpg",
+        "cap": "品牌背板与座凳"
+      },
+      {
+        "key": "jun-high",
+        "src": "/mob-portfolio/preview-3d/case-media/retail/jun-high-480.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/retail/jun-high.jpg",
+        "cap": "品牌背板高视角"
+      },
+      {
+        "key": "jun-plan",
+        "src": "/mob-portfolio/preview-3d/case-media/retail/jun-plan-480.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/retail/jun-plan.jpg",
+        "cap": "展台俯视"
+      },
+      {
+        "key": "jun-sign",
+        "src": "/mob-portfolio/preview-3d/case-media/retail/jun-sign-480.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/retail/jun-sign.jpg",
+        "cap": "蓝色车型牌方案"
+      },
+      {
+        "key": "chairs-front",
+        "src": "/mob-portfolio/preview-3d/case-media/retail/chairs-front-480.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/retail/chairs-front.jpg",
+        "cap": "折叠椅布置正面"
+      },
+      {
+        "key": "chairs-reception",
+        "src": "/mob-portfolio/preview-3d/case-media/retail/chairs-reception-480.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/retail/chairs-reception.jpg",
+        "cap": "接待侧与折叠椅"
+      },
+      {
+        "key": "chairs-left",
+        "src": "/mob-portfolio/preview-3d/case-media/retail/chairs-left-480.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/retail/chairs-left.jpg",
+        "cap": "展车左前侧"
+      },
+      {
+        "key": "chairs-rear",
+        "src": "/mob-portfolio/preview-3d/case-media/retail/chairs-rear-480.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/retail/chairs-rear.jpg",
+        "cap": "背板与折叠椅"
+      }
+    ]
+  },
+  "/mob-portfolio/preview-3d/xt5-creative-exhibition.html": {
+    "number": 11,
+    "title": "XT5 创意外展",
+    "hero": {
+      "key": "cover",
+      "src": "/mob-portfolio/assets/images/xt5-outreach/cover-1600.jpg",
+      "href": "/mob-portfolio/assets/images/xt5-outreach/cover-2560.jpg",
+      "cap": "外展空间 · 入口夜景方案渲染 · 后期成片"
+    },
+    "chapters": [
+      {
+        "title": "岩壁与入口",
+        "copy": "车辆位于橙色岩壁之间，外景入口为矩形开口。",
+        "pictures": [
+          {
+            "key": "canyon-a",
+            "src": "/mob-portfolio/assets/images/xt5-outreach/canyon-a-1600.jpg",
+            "href": "/mob-portfolio/assets/images/xt5-outreach/canyon-a-2560.jpg",
+            "cap": "岩壁间的车辆"
+          },
+          {
+            "key": "entry-day",
+            "src": "/mob-portfolio/preview-3d/case-media/canyon/entry-day-768.webp",
+            "href": "/mob-portfolio/preview-3d/case-media/canyon/entry-day.jpg",
+            "cap": "建筑入口外景"
+          }
+        ],
+        "layout": "asymmetric",
+        "reference": {
+          "src": "/mob-portfolio/assets/editorial/photos/antelope-canyon-photo.jpg",
+          "width": 2400,
+          "height": 1697,
+          "alt": "Antelope Canyon",
+          "title": "Antelope Canyon",
+          "credit": "Mferbfriske，《Upper antelope canyon light beam》，未裁切",
+          "source": "https://commons.wikimedia.org/wiki/File:Upper_antelope_canyon_light_beam_page_arizona_-_Flickr_-_Mferbfriske.jpg",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+        }
+      },
+      {
+        "title": "岩壁与深色体块",
+        "copy": "暖色岩壁两侧围合，中间可见深色建筑体块。",
+        "pictures": [
+          {
+            "key": "canyon-b",
+            "src": "/mob-portfolio/assets/images/xt5-outreach/canyon-b-1600.jpg",
+            "href": "/mob-portfolio/assets/images/xt5-outreach/canyon-b-2560.jpg",
+            "cap": "岩壁间的深色体块"
+          },
+          {
+            "key": "roof",
+            "src": "/mob-portfolio/assets/images/xt5-outreach/roof-1600.jpg",
+            "href": "/mob-portfolio/assets/images/xt5-outreach/roof-2560.jpg",
+            "cap": "屋面俯视"
+          }
+        ],
+        "layout": "spread"
+      },
+      {
+        "title": "峡谷与瀑布画面",
+        "copy": "两张图的车后背景分别呈现峡谷与瀑布。",
+        "pictures": [
+          {
+            "key": "screen-canyon",
+            "src": "/mob-portfolio/preview-3d/case-media/canyon/screen-canyon-768.webp",
+            "href": "/mob-portfolio/preview-3d/case-media/canyon/screen-canyon.jpg",
+            "cap": "峡谷画面与车辆"
+          },
+          {
+            "key": "screen-falls",
+            "src": "/mob-portfolio/preview-3d/case-media/canyon/screen-falls-768.webp",
+            "href": "/mob-portfolio/preview-3d/case-media/canyon/screen-falls.jpg",
+            "cap": "瀑布画面与车辆"
+          }
+        ],
+        "layout": "asymmetric"
+      }
+    ],
+    "archive": [
+      {
+        "key": "cover",
+        "src": "/mob-portfolio/assets/images/xt5-outreach/cover-1600.jpg",
+        "href": "/mob-portfolio/assets/images/xt5-outreach/cover-2560.jpg",
+        "cap": "外展空间 · 入口夜景方案渲染 · 后期成片"
+      },
+      {
+        "key": "entry-day",
+        "src": "/mob-portfolio/preview-3d/case-media/canyon/entry-day-768.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/canyon/entry-day.jpg",
+        "cap": "建筑入口外景"
+      },
+      {
+        "key": "canyon-a",
+        "src": "/mob-portfolio/assets/images/xt5-outreach/canyon-a-1600.jpg",
+        "href": "/mob-portfolio/assets/images/xt5-outreach/canyon-a-2560.jpg",
+        "cap": "岩壁间的车辆"
+      },
+      {
+        "key": "canyon-b",
+        "src": "/mob-portfolio/assets/images/xt5-outreach/canyon-b-1600.jpg",
+        "href": "/mob-portfolio/assets/images/xt5-outreach/canyon-b-2560.jpg",
+        "cap": "岩壁间的深色体块"
+      },
+      {
+        "key": "portrait",
+        "src": "/mob-portfolio/assets/images/xt5-outreach/portrait-1600.jpg",
+        "href": "/mob-portfolio/assets/images/xt5-outreach/portrait-2560.jpg",
+        "cap": "谷底展区 · 竖幅方案渲染 · 后期成片"
+      },
+      {
+        "key": "overview",
+        "src": "/mob-portfolio/assets/images/xt5-outreach/overview-1600.jpg",
+        "href": "/mob-portfolio/assets/images/xt5-outreach/overview-2560.jpg",
+        "cap": "整体空间 · 鸟瞰方案渲染 · 后期成片"
+      },
+      {
+        "key": "roof",
+        "src": "/mob-portfolio/assets/images/xt5-outreach/roof-1600.jpg",
+        "href": "/mob-portfolio/assets/images/xt5-outreach/roof-2560.jpg",
+        "cap": "屋面俯视"
+      },
+      {
+        "key": "screen-canyon",
+        "src": "/mob-portfolio/preview-3d/case-media/canyon/screen-canyon-768.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/canyon/screen-canyon.jpg",
+        "cap": "峡谷画面与车辆"
+      },
+      {
+        "key": "screen-grass",
+        "src": "/mob-portfolio/preview-3d/case-media/canyon/screen-grass-768.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/canyon/screen-grass.jpg",
+        "cap": "屋顶弧屏换成草原画面，绿色 XT5 仍停在同一位置。"
+      },
+      {
+        "key": "screen-falls",
+        "src": "/mob-portfolio/preview-3d/case-media/canyon/screen-falls-768.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/canyon/screen-falls.jpg",
+        "cap": "瀑布画面与车辆"
+      },
+      {
+        "key": "screen-sunset",
+        "src": "/mob-portfolio/preview-3d/case-media/canyon/screen-sunset-768.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/canyon/screen-sunset.jpg",
+        "cap": "屋顶弧屏换成暖黄色的日落画面。"
+      },
+      {
+        "key": "screen-gold",
+        "src": "/mob-portfolio/preview-3d/case-media/canyon/screen-gold-768.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/canyon/screen-gold.jpg",
+        "cap": "谷底弧屏 · 暖金方案"
+      },
+      {
+        "key": "interior-a",
+        "src": "/mob-portfolio/assets/images/xt5-outreach/interior-a-1600.jpg",
+        "href": "/mob-portfolio/assets/images/xt5-outreach/interior-a-2560.jpg",
+        "cap": "室内休息与接待方案渲染"
+      },
+      {
+        "key": "interior-b",
+        "src": "/mob-portfolio/assets/images/xt5-outreach/interior-b-1600.jpg",
+        "href": "/mob-portfolio/assets/images/xt5-outreach/interior-b-2560.jpg",
+        "cap": "室内底盘展示方案渲染 平直的深色背板承托底盘总成。沿上缘掠过的暖光，把背板与粗糙岩面分开。"
+      }
+    ]
+  },
+  "/mob-portfolio/preview-3d/local-cases/xian-v-academy.html": {
+    "number": 12,
+    "title": "西安 V Academy 试驾学院",
+    "hero": {
+      "key": "01",
+      "src": "/mob-portfolio/preview-3d/local-cases/assets/xian-v-academy/01-1280.webp",
+      "href": "/mob-portfolio/preview-3d/local-cases/assets/xian-v-academy/01.jpg",
+      "cap": "室内展车主视觉↗"
+    },
+    "chapters": [
+      {
+        "title": "临窗休息区",
+        "copy": "一排沙发沿落地窗布置，两端可见屏幕。",
+        "pictures": [
+          {
+            "key": "03",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/xian-v-academy/03-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/xian-v-academy/03.jpg",
+            "cap": "落地窗与休息座席"
+          }
+        ],
+        "layout": "single"
+      },
+      {
+        "title": "室内陈列与座席",
+        "pictures": [
+          {
+            "key": "04",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/xian-v-academy/04-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/xian-v-academy/04.jpg",
+            "cap": "轮组陈列"
+          },
+          {
+            "key": "05",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/xian-v-academy/05-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/xian-v-academy/05.jpg",
+            "cap": "临窗座席"
+          }
+        ],
+        "layout": "spread",
+        "reference": {
+          "src": "/mob-portfolio/assets/editorial/photos/p6-room.jpg",
+          "title": "临窗座席与纵向桌列",
+          "alt": "大面积落地窗前有多列长桌和座椅，桌椅之间留出直通窗边的通道",
+          "credit": "runda choo，未裁切",
+          "source": "https://unsplash.com/photos/modern-conference-room-with-long-tables-and-large-windows-M6hRIy1kLwU",
+          "license": "Unsplash License",
+          "licenseUrl": "https://unsplash.com/license",
+          "pair": "成列座席朝向整面落地窗，几条桌间过道贯通到窗前。",
+          "width": 960,
+          "height": 640
+        }
+      }
+    ],
+    "archive": [
+      {
+        "key": "01",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/xian-v-academy/01-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/xian-v-academy/01.jpg",
+        "cap": "室内展车主视觉"
+      },
+      {
+        "key": "03",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/xian-v-academy/03-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/xian-v-academy/03.jpg",
+        "cap": "临窗长桌"
+      },
+      {
+        "key": "05",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/xian-v-academy/05-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/xian-v-academy/05.jpg",
+        "cap": "临窗座席"
+      }
+    ]
+  },
+  "/mob-portfolio/review/index.html#case/anniversary": {
+    "number": 13,
+    "title": "上汽通用司庆与泛亚家庭日",
+    "hero": {
+      "key": "anniversary-1",
+      "src": "/mob-portfolio/review/media/anniversary-1-480.webp",
+      "href": "/mob-portfolio/review/media/anniversary-1-480.webp",
+      "cap": "赛道展具 · 顶视"
+    },
+    "chapters": [
+      {
+        "title": "展车与红白边线",
+        "copy": "车辆置于黑色地台上，左右两侧有红白相间边线。",
+        "pictures": [
+          {
+            "key": "anniversary-3",
+            "src": "/mob-portfolio/review/media/anniversary-3-480.webp",
+            "href": "/mob-portfolio/review/media/anniversary-3-480.webp",
+            "cap": "车辆正视"
+          }
+        ],
+        "layout": "single",
+        "reference": {
+          "src": "/mob-portfolio/assets/editorial/photos/track-kerb-detail.jpg",
+          "title": "赛道路肩的红白色带",
+          "alt": "赛道一侧的路肩由红白相间的短条组成，沿着深色路面边缘延伸",
+          "credit": "Nic Redhead，等比缩小、未裁切",
+          "source": "https://commons.wikimedia.org/wiki/File:Kerb_(4948960272).jpg",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "pair": "一段段红白短条紧贴深色路面边缘，顺着路肩向远处延伸。",
+          "width": 960,
+          "height": 1439
+        }
+      },
+      {
+        "title": "暖色展示组",
+        "copy": "车辆旁是暖色灯光、圆形地台和 VISTIQ 字样。",
+        "pictures": [
+          {
+            "key": "anniversary-2",
+            "src": "/mob-portfolio/review/media/anniversary-2-480.webp",
+            "href": "/mob-portfolio/review/media/anniversary-2-480.webp",
+            "cap": "暖色展示组视图一"
+          },
+          {
+            "key": "anniversary-4",
+            "src": "/mob-portfolio/review/media/anniversary-4-480.webp",
+            "href": "/mob-portfolio/review/media/anniversary-4-480.webp",
+            "cap": "暖色展示组视图二"
+          }
+        ],
+        "layout": "spread"
+      }
+    ],
+    "archive": [
+      {
+        "key": "anniversary-1",
+        "src": "/mob-portfolio/review/media/anniversary-1-480.webp",
+        "href": "/mob-portfolio/review/media/anniversary-1-480.webp",
+        "cap": "赛道展具 · 顶视"
+      },
+      {
+        "key": "anniversary-2",
+        "src": "/mob-portfolio/review/media/anniversary-2-480.webp",
+        "href": "/mob-portfolio/review/media/anniversary-2-480.webp",
+        "cap": "暖色展示组视图一"
+      },
+      {
+        "key": "anniversary-4",
+        "src": "/mob-portfolio/review/media/anniversary-4-480.webp",
+        "href": "/mob-portfolio/review/media/anniversary-4-480.webp",
+        "cap": "暖色展示组视图二"
+      },
+      {
+        "key": "anniversary-3",
+        "src": "/mob-portfolio/review/media/anniversary-3-480.webp",
+        "href": "/mob-portfolio/review/media/anniversary-3-480.webp",
+        "cap": "车辆正视"
+      }
+    ]
+  },
+  "/mob-portfolio/volvo-showroom-renovation.html": {
+    "number": 14,
+    "title": "VOLVO展厅空间改造",
+    "hero": {
+      "key": "05",
+      "src": "/mob-portfolio/assets/images/volvo-showroom-renovation/05-1600.jpg",
+      "href": "/mob-portfolio/assets/images/volvo-showroom-renovation/05-1600.jpg",
+      "cap": "室内休息区 放大图片"
+    },
+    "chapters": [
+      {
+        "title": "展厅总览",
+        "copy": "俯视图里，车辆、座椅与方形围合区分开布置。",
+        "pictures": [
+          {
+            "key": "02",
+            "src": "/mob-portfolio/assets/images/volvo-showroom-renovation/02-1600.jpg",
+            "href": "/mob-portfolio/assets/images/volvo-showroom-renovation/02-1600.jpg",
+            "cap": "展厅俯视"
+          },
+          {
+            "key": "04",
+            "src": "/mob-portfolio/assets/images/volvo-showroom-renovation/04-1600.jpg",
+            "href": "/mob-portfolio/assets/images/volvo-showroom-renovation/04-1600.jpg",
+            "cap": "座席与展示背景"
+          }
+        ],
+        "layout": "asymmetric"
+      },
+      {
+        "title": "白色台面与背板",
+        "copy": "背板上有车辆画面，下方并排放置两座白色台体。",
+        "pictures": [
+          {
+            "key": "reception",
+            "src": "/mob-portfolio/assets/images/volvo-showroom-renovation/reception-1600.jpg",
+            "href": "/mob-portfolio/assets/images/volvo-showroom-renovation/reception-1600.jpg",
+            "cap": "白色台体和背板"
+          }
+        ],
+        "layout": "single"
+      },
+      {
+        "title": "室内与室外车列",
+        "pictures": [
+          {
+            "key": "01",
+            "src": "/mob-portfolio/assets/images/volvo-showroom-renovation/01-1600.jpg",
+            "href": "/mob-portfolio/assets/images/volvo-showroom-renovation/01-1600.jpg",
+            "cap": "临窗展车"
+          },
+          {
+            "key": "06",
+            "src": "/mob-portfolio/assets/images/volvo-showroom-renovation/06-1600.jpg",
+            "href": "/mob-portfolio/assets/images/volvo-showroom-renovation/06-1600.jpg",
+            "cap": "室外车辆排列"
+          }
+        ],
+        "layout": "asymmetric",
+        "reference": {
+          "src": "/mob-portfolio/assets/editorial/photos/bmw-roadsters.jpg",
+          "title": "落地玻璃旁的汽车陈列",
+          "alt": "玻璃隔墙前的几辆展车和反光地面",
+          "credit": "Jiří Sedláček，未裁切",
+          "source": "https://commons.wikimedia.org/wiki/File:Exhibition_of_roadster_cars_in_BMW-Museum_in_Munich,_Bayern.JPG",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "pair": "展车与玻璃界面之间留出空地，地面映出展车和窗光。",
+          "width": 960,
+          "height": 640
+        }
+      }
+    ],
+    "archive": [
+      {
+        "key": "05",
+        "src": "/mob-portfolio/assets/images/volvo-showroom-renovation/05-1600.jpg",
+        "href": "/mob-portfolio/assets/images/volvo-showroom-renovation/05-1600.jpg",
+        "cap": "室内休息区"
+      },
+      {
+        "key": "04",
+        "src": "/mob-portfolio/assets/images/volvo-showroom-renovation/04-1600.jpg",
+        "href": "/mob-portfolio/assets/images/volvo-showroom-renovation/04-1600.jpg",
+        "cap": "座席与展示背景"
+      },
+      {
+        "key": "02",
+        "src": "/mob-portfolio/assets/images/volvo-showroom-renovation/02-1600.jpg",
+        "href": "/mob-portfolio/assets/images/volvo-showroom-renovation/02-1600.jpg",
+        "cap": "展厅俯视"
+      },
+      {
+        "key": "reception",
+        "src": "/mob-portfolio/assets/images/volvo-showroom-renovation/reception-1600.jpg",
+        "href": "/mob-portfolio/assets/images/volvo-showroom-renovation/reception-1600.jpg",
+        "cap": "白色台体和背板"
+      },
+      {
+        "key": "01",
+        "src": "/mob-portfolio/assets/images/volvo-showroom-renovation/01-1600.jpg",
+        "href": "/mob-portfolio/assets/images/volvo-showroom-renovation/01-1600.jpg",
+        "cap": "临窗展车"
+      },
+      {
+        "key": "06",
+        "src": "/mob-portfolio/assets/images/volvo-showroom-renovation/06-1600.jpg",
+        "href": "/mob-portfolio/assets/images/volvo-showroom-renovation/06-1600.jpg",
+        "cap": "室外车辆排列"
+      }
+    ]
+  },
+  "/mob-portfolio/preview-3d/local-cases/buick-posm.html": {
+    "number": 15,
+    "title": "别克 POSM",
+    "hero": {
+      "key": "01",
+      "src": "/mob-portfolio/preview-3d/local-cases/assets/buick-posm/01-1280.webp",
+      "href": "/mob-portfolio/preview-3d/local-cases/assets/buick-posm/01.jpg",
+      "cap": "门店陈列主视觉↗"
+    },
+    "chapters": [
+      {
+        "title": "展厅物料",
+        "copy": "车辆上方悬挂多幅竖向画面。",
+        "pictures": [
+          {
+            "key": "02",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/buick-posm/02-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/buick-posm/02.jpg",
+            "cap": "展厅与竖幅画面"
+          }
+        ],
+        "layout": "single"
+      },
+      {
+        "title": "竖式展牌",
+        "pictures": [
+          {
+            "key": "08",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/buick-posm/08-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/buick-posm/08.jpg",
+            "cap": "竖式展牌"
+          }
+        ],
+        "layout": "single"
+      }
+    ],
+    "archive": [
+      {
+        "key": "01",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/buick-posm/01-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/buick-posm/01.jpg",
+        "cap": "门店陈列主视觉"
+      },
+      {
+        "key": "08",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/buick-posm/08-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/buick-posm/08.jpg",
+        "cap": "竖式展牌"
+      }
+    ]
+  },
+  "/mob-portfolio/review/index.html#case/yangshuo": {
+    "number": 16,
+    "title": "阳朔活动",
+    "hero": {
+      "key": "yangshuo-1",
+      "src": "/mob-portfolio/review/media/yangshuo-1-480.webp",
+      "href": "/mob-portfolio/review/media/yangshuo-1-480.webp",
+      "cap": "接待区主视觉"
+    },
+    "chapters": [
+      {
+        "title": "场地外景",
+        "copy": "低矮字样沿场地布置，后方是坡顶建筑。",
+        "pictures": [
+          {
+            "key": "yangshuo-2",
+            "src": "/mob-portfolio/review/media/yangshuo-2-480.webp",
+            "href": "/mob-portfolio/review/media/yangshuo-2-480.webp",
+            "cap": "阳朔场地外景"
+          }
+        ],
+        "layout": "single"
+      },
+      {
+        "title": "盒装陈列",
+        "pictures": [
+          {
+            "key": "yangshuo-4",
+            "src": "/mob-portfolio/review/media/yangshuo-4-480.webp",
+            "href": "/mob-portfolio/review/media/yangshuo-4-480.webp",
+            "cap": "黄色盒体及内部陈列"
+          }
+        ],
+        "layout": "single",
+        "reference": {
+          "src": "/mob-portfolio/assets/editorial/photos/dressing-box.jpg",
+          "title": "开盖收纳盒的内格",
+          "alt": "掀开盒盖后露出的长隔间和小方格",
+          "credit": "Auckland Museum Collections，未裁切",
+          "source": "https://commons.wikimedia.org/wiki/File:Box%2C_dressing_(51368041302).jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "pair": "盒盖抬起后，长隔位与小分格在同一张照片里都能看清。",
+          "width": 960,
+          "height": 1440
+        }
+      }
+    ],
+    "archive": [
+      {
+        "key": "yangshuo-1",
+        "src": "/mob-portfolio/review/media/yangshuo-1-480.webp",
+        "href": "/mob-portfolio/review/media/yangshuo-1-480.webp",
+        "cap": "接待区主视觉"
+      },
+      {
+        "key": "yangshuo-2",
+        "src": "/mob-portfolio/review/media/yangshuo-2-480.webp",
+        "href": "/mob-portfolio/review/media/yangshuo-2-480.webp",
+        "cap": "阳朔场地外景"
+      },
+      {
+        "key": "yangshuo-4",
+        "src": "/mob-portfolio/review/media/yangshuo-4-480.webp",
+        "href": "/mob-portfolio/review/media/yangshuo-4-480.webp",
+        "cap": "黄色盒体及内部陈列"
+      }
+    ]
+  },
+  "/mob-portfolio/ct6-creative-exhibition.html": {
+    "number": 17,
+    "title": "CT6创意外展",
+    "hero": {
+      "key": "cover",
+      "src": "/mob-portfolio/assets/images/ct6-outreach/cover-1600.jpg",
+      "href": "/mob-portfolio/assets/images/ct6-outreach/cover-1600.jpg",
+      "cap": "展台整体 · 洽谈区视角 放大图片"
+    },
+    "chapters": [
+      {
+        "title": "蓝色展台",
+        "copy": "俯视图中，展车位于蓝色展台中央，圆形装置分布在周围。",
+        "pictures": [
+          {
+            "key": "plan",
+            "src": "/mob-portfolio/assets/images/ct6-outreach/plan-1600.jpg",
+            "href": "/mob-portfolio/assets/images/ct6-outreach/plan-1600.jpg",
+            "cap": "展台俯视"
+          },
+          {
+            "key": "overall",
+            "src": "/mob-portfolio/assets/images/ct6-outreach/overall-1600.jpg",
+            "href": "/mob-portfolio/assets/images/ct6-outreach/overall-1600.jpg",
+            "cap": "展台外观"
+          }
+        ],
+        "layout": "asymmetric"
+      },
+      {
+        "title": "圆盘近景",
+        "copy": "透明圆盘中央可见黑色放射状形态。",
+        "pictures": [
+          {
+            "key": "fluid-b",
+            "src": "/mob-portfolio/assets/images/ct6-outreach/fluid-b-1600.jpg",
+            "href": "/mob-portfolio/assets/images/ct6-outreach/fluid-b-1600.jpg",
+            "cap": "圆盘近景一"
+          },
+          {
+            "key": "fluid-a",
+            "src": "/mob-portfolio/assets/images/ct6-outreach/fluid-a-1600.jpg",
+            "href": "/mob-portfolio/assets/images/ct6-outreach/fluid-a-1600.jpg",
+            "cap": "圆盘近景二"
+          }
+        ],
+        "layout": "spread"
+      },
+      {
+        "title": "深色屏面",
+        "pictures": [
+          {
+            "key": "rear",
+            "src": "/mob-portfolio/assets/images/ct6-outreach/rear-1600.jpg",
+            "href": "/mob-portfolio/assets/images/ct6-outreach/rear-1600.jpg",
+            "cap": "展台背面"
+          },
+          {
+            "key": "screen",
+            "src": "/mob-portfolio/assets/images/ct6-outreach/screen-1600.jpg",
+            "href": "/mob-portfolio/assets/images/ct6-outreach/screen-1600.jpg",
+            "cap": "屏面与蓝色台面"
+          }
+        ],
+        "layout": "asymmetric"
+      }
+    ],
+    "archive": [
+      {
+        "key": "cover",
+        "src": "/mob-portfolio/assets/images/ct6-outreach/cover-1600.jpg",
+        "href": "/mob-portfolio/assets/images/ct6-outreach/cover-1600.jpg",
+        "cap": "展台整体 · 洽谈区视角"
+      },
+      {
+        "key": "fluid-a",
+        "src": "/mob-portfolio/assets/images/ct6-outreach/fluid-a-1600.jpg",
+        "href": "/mob-portfolio/assets/images/ct6-outreach/fluid-a-1600.jpg",
+        "cap": "圆盘近景二"
+      },
+      {
+        "key": "fluid-b",
+        "src": "/mob-portfolio/assets/images/ct6-outreach/fluid-b-1600.jpg",
+        "href": "/mob-portfolio/assets/images/ct6-outreach/fluid-b-1600.jpg",
+        "cap": "圆盘近景一"
+      },
+      {
+        "key": "vehicle-a",
+        "src": "/mob-portfolio/assets/images/ct6-outreach/vehicle-a-1600.jpg",
+        "href": "/mob-portfolio/assets/images/ct6-outreach/vehicle-a-1600.jpg",
+        "cap": "车辆与装置陈列"
+      },
+      {
+        "key": "lounge",
+        "src": "/mob-portfolio/assets/images/ct6-outreach/lounge-1600.jpg",
+        "href": "/mob-portfolio/assets/images/ct6-outreach/lounge-1600.jpg",
+        "cap": "洽谈区与展示细节"
+      },
+      {
+        "key": "plan",
+        "src": "/mob-portfolio/assets/images/ct6-outreach/plan-1600.jpg",
+        "href": "/mob-portfolio/assets/images/ct6-outreach/plan-1600.jpg",
+        "cap": "展台俯视"
+      },
+      {
+        "key": "overall",
+        "src": "/mob-portfolio/assets/images/ct6-outreach/overall-1600.jpg",
+        "href": "/mob-portfolio/assets/images/ct6-outreach/overall-1600.jpg",
+        "cap": "展台外观"
+      },
+      {
+        "key": "rear",
+        "src": "/mob-portfolio/assets/images/ct6-outreach/rear-1600.jpg",
+        "href": "/mob-portfolio/assets/images/ct6-outreach/rear-1600.jpg",
+        "cap": "展台背面"
+      },
+      {
+        "key": "vehicle-b",
+        "src": "/mob-portfolio/assets/images/ct6-outreach/vehicle-b-1600.jpg",
+        "href": "/mob-portfolio/assets/images/ct6-outreach/vehicle-b-1600.jpg",
+        "cap": "车辆展示 · 正面"
+      },
+      {
+        "key": "screen",
+        "src": "/mob-portfolio/assets/images/ct6-outreach/screen-1600.jpg",
+        "href": "/mob-portfolio/assets/images/ct6-outreach/screen-1600.jpg",
+        "cap": "屏面与蓝色台面"
+      }
+    ]
+  },
+  "/mob-portfolio/xt5-tibet.html": {
+    "number": 18,
+    "title": "XT5西藏自驾",
+    "hero": {
+      "key": "01",
+      "src": "/mob-portfolio/assets/images/xt5-tibet/01-1600.jpg",
+      "href": "/mob-portfolio/assets/images/xt5-tibet/01-1600.jpg",
+      "cap": "山地营地主视觉 放大图片"
+    },
+    "chapters": [
+      {
+        "title": "湖岸与山路",
+        "copy": "湖岸图保留水面和远山，山路图将车辆放在近处，远处仍能看到层层山脊。",
+        "pictures": [
+          {
+            "key": "04",
+            "src": "/mob-portfolio/assets/images/xt5-tibet/04-1600.jpg",
+            "href": "/mob-portfolio/assets/images/xt5-tibet/04-1600.jpg",
+            "cap": "湖岸夜景"
+          },
+          {
+            "key": "06",
+            "src": "/mob-portfolio/assets/images/xt5-tibet/06-1600.jpg",
+            "href": "/mob-portfolio/assets/images/xt5-tibet/06-1600.jpg",
+            "cap": "山路展车"
+          }
+        ],
+        "layout": "asymmetric"
+      },
+      {
+        "title": "草地布置",
+        "copy": "座椅分组摆放，后方是横向的品牌字架。",
+        "pictures": [
+          {
+            "key": "08",
+            "src": "/mob-portfolio/assets/images/xt5-tibet/08-1600.jpg",
+            "href": "/mob-portfolio/assets/images/xt5-tibet/08-1600.jpg",
+            "cap": "草地夜景"
+          },
+          {
+            "key": "09",
+            "src": "/mob-portfolio/assets/images/xt5-tibet/09-1600.jpg",
+            "href": "/mob-portfolio/assets/images/xt5-tibet/09-1600.jpg",
+            "cap": "草地俯视"
+          }
+        ],
+        "layout": "spread"
+      },
+      {
+        "title": "黑色盒体",
+        "pictures": [
+          {
+            "key": "11",
+            "src": "/mob-portfolio/assets/images/xt5-tibet/11-1600.jpg",
+            "href": "/mob-portfolio/assets/images/xt5-tibet/11-1600.jpg",
+            "cap": "盒体打开"
+          },
+          {
+            "key": "10",
+            "src": "/mob-portfolio/assets/images/xt5-tibet/10-1600.jpg",
+            "href": "/mob-portfolio/assets/images/xt5-tibet/10-1600.jpg",
+            "cap": "盒体闭合"
+          }
+        ],
+        "layout": "asymmetric"
+      }
+    ],
+    "archive": [
+      {
+        "key": "01",
+        "src": "/mob-portfolio/assets/images/xt5-tibet/01-1600.jpg",
+        "href": "/mob-portfolio/assets/images/xt5-tibet/01-1600.jpg",
+        "cap": "山地营地主视觉"
+      },
+      {
+        "key": "04",
+        "src": "/mob-portfolio/assets/images/xt5-tibet/04-1600.jpg",
+        "href": "/mob-portfolio/assets/images/xt5-tibet/04-1600.jpg",
+        "cap": "湖岸夜景"
+      },
+      {
+        "key": "06",
+        "src": "/mob-portfolio/assets/images/xt5-tibet/06-1600.jpg",
+        "href": "/mob-portfolio/assets/images/xt5-tibet/06-1600.jpg",
+        "cap": "山路展车"
+      },
+      {
+        "key": "11",
+        "src": "/mob-portfolio/assets/images/xt5-tibet/11-1600.jpg",
+        "href": "/mob-portfolio/assets/images/xt5-tibet/11-1600.jpg",
+        "cap": "盒体打开"
+      },
+      {
+        "key": "10",
+        "src": "/mob-portfolio/assets/images/xt5-tibet/10-1600.jpg",
+        "href": "/mob-portfolio/assets/images/xt5-tibet/10-1600.jpg",
+        "cap": "盒体闭合"
+      },
+      {
+        "key": "02",
+        "src": "/mob-portfolio/assets/images/xt5-tibet/02-1600.jpg",
+        "href": "/mob-portfolio/assets/images/xt5-tibet/02-1600.jpg",
+        "cap": "草地展陈"
+      },
+      {
+        "key": "03",
+        "src": "/mob-portfolio/assets/images/xt5-tibet/03-1600.jpg",
+        "href": "/mob-portfolio/assets/images/xt5-tibet/03-1600.jpg",
+        "cap": "户外装置与展车"
+      },
+      {
+        "key": "05",
+        "src": "/mob-portfolio/assets/images/xt5-tibet/05-1600.jpg",
+        "href": "/mob-portfolio/assets/images/xt5-tibet/05-1600.jpg",
+        "cap": "沿途布置"
+      },
+      {
+        "key": "07",
+        "src": "/mob-portfolio/assets/images/xt5-tibet/07-1600.jpg",
+        "href": "/mob-portfolio/assets/images/xt5-tibet/07-1600.jpg",
+        "cap": "林间展车"
+      },
+      {
+        "key": "08",
+        "src": "/mob-portfolio/assets/images/xt5-tibet/08-1600.jpg",
+        "href": "/mob-portfolio/assets/images/xt5-tibet/08-1600.jpg",
+        "cap": "草地夜景"
+      },
+      {
+        "key": "09",
+        "src": "/mob-portfolio/assets/images/xt5-tibet/09-1600.jpg",
+        "href": "/mob-portfolio/assets/images/xt5-tibet/09-1600.jpg",
+        "cap": "草地俯视"
+      }
+    ]
+  },
+  "/mob-portfolio/preview-3d/volvo-music-festival.html": {
+    "number": 19,
+    "title": "沃尔沃 音乐节",
+    "hero": {
+      "key": "aurora",
+      "src": "/mob-portfolio/assets/images/volvo-music-festival/01-1600.jpg",
+      "href": "/mob-portfolio/preview-3d/case-media/volvo/aurora.png",
+      "cap": "极光展区全景方案渲染 · 光影精修"
+    },
+    "chapters": [
+      {
+        "title": "草地夜景",
+        "copy": "亮起的小屋和车辆沿草地边缘排列。",
+        "pictures": [
+          {
+            "key": "03",
+            "src": "/mob-portfolio/assets/images/volvo-music-festival/03-1600.jpg",
+            "href": "/mob-portfolio/assets/images/volvo-music-festival/03-2560.jpg",
+            "cap": "草地夜景"
+          }
+        ],
+        "layout": "single"
+      },
+      {
+        "title": "蓝绿背景",
+        "copy": "白色张拉形态前有桌椅，一侧停着车辆。",
+        "pictures": [
+          {
+            "key": "02",
+            "src": "/mob-portfolio/assets/images/volvo-music-festival/02-1600.jpg",
+            "href": "/mob-portfolio/assets/images/volvo-music-festival/02-2560.jpg",
+            "cap": "蓝绿光背景与布置"
+          }
+        ],
+        "layout": "single",
+        "reference": {
+          "src": "/mob-portfolio/assets/editorial/photos/terrace-sails.jpg",
+          "title": "海边露台的张拉篷面",
+          "alt": "露台上从高低不同的支点拉开的三角篷面",
+          "credit": "PattayaPatrol，未裁切",
+          "source": "https://commons.wikimedia.org/wiki/File:DFC_4594_Empty_seaside_terrace_at_dusk_shaded_by_triangular_sail_canopies_as_the_sun_sets.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "pair": "两幅图都能看到篷面从高低不同的支点拉开。",
+          "width": 960,
+          "height": 640
+        }
+      }
+    ],
+    "archive": [
+      {
+        "key": "aurora",
+        "src": "/mob-portfolio/assets/images/volvo-music-festival/01-1600.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/volvo/aurora.png",
+        "cap": "极光展区全景方案渲染 · 光影精修"
+      },
+      {
+        "key": "02",
+        "src": "/mob-portfolio/assets/images/volvo-music-festival/02-1600.jpg",
+        "href": "/mob-portfolio/assets/images/volvo-music-festival/02-2560.jpg",
+        "cap": "蓝绿光背景与布置"
+      },
+      {
+        "key": "03",
+        "src": "/mob-portfolio/assets/images/volvo-music-festival/03-1600.jpg",
+        "href": "/mob-portfolio/assets/images/volvo-music-festival/03-2560.jpg",
+        "cap": "草地夜景"
+      }
+    ]
+  },
+  "/mob-portfolio/cadillac-changsha.html": {
+    "number": 20,
+    "title": "CADILLAC长沙创意外展",
+    "hero": {
+      "key": "cover",
+      "src": "/mob-portfolio/assets/images/changsha/cover-1600.jpg",
+      "href": "/mob-portfolio/assets/images/changsha/cover-1600.jpg",
+      "cap": "整体展台 · 咖啡区视角 放大图片"
+    },
+    "chapters": [
+      {
+        "title": "橙色车与圆形背景",
+        "copy": "橙色展车前后分布着圆形亮面、深色立面与绿植。",
+        "pictures": [
+          {
+            "key": "reverse",
+            "src": "/mob-portfolio/assets/images/changsha/reverse-1600.jpg",
+            "href": "/mob-portfolio/assets/images/changsha/reverse-1600.jpg",
+            "cap": "橙色展台鸟瞰"
+          },
+          {
+            "key": "outdoor-front",
+            "src": "/mob-portfolio/assets/images/changsha/outdoor-front-1600.jpg",
+            "href": "/mob-portfolio/assets/images/changsha/outdoor-front-1600.jpg",
+            "cap": "橙色车辆正视"
+          }
+        ],
+        "layout": "asymmetric",
+        "reference": {
+          "src": "/mob-portfolio/assets/editorial/photos/p7-sunpair.jpg",
+          "title": "橙色日轮与前景剪影",
+          "alt": "暗红天空中橙色日轮位于两个人物剪影正后方",
+          "credit": "Sushanta Rokka，未裁切",
+          "source": "https://unsplash.com/photos/couple-silhouetted-against-a-large-setting-sun-Z4pxPDiGISo",
+          "license": "Unsplash License",
+          "licenseUrl": "https://unsplash.com/license",
+          "pair": "橙色日轮亮在前景剪影正后方，圆弧与人物轮廓能同时看清。",
+          "width": 960,
+          "height": 640
+        }
+      },
+      {
+        "title": "蓝色场景",
+        "copy": "银色展车旁是蓝色立面、吧台和高脚凳。",
+        "pictures": [
+          {
+            "key": "coffee-vehicle",
+            "src": "/mob-portfolio/assets/images/changsha/coffee-vehicle-1600.jpg",
+            "href": "/mob-portfolio/assets/images/changsha/coffee-vehicle-1600.jpg",
+            "cap": "蓝色场景斜视"
+          },
+          {
+            "key": "coffee-wide",
+            "src": "/mob-portfolio/assets/images/changsha/coffee-wide-1600.jpg",
+            "href": "/mob-portfolio/assets/images/changsha/coffee-wide-1600.jpg",
+            "cap": "蓝色场景侧视"
+          }
+        ],
+        "layout": "spread"
+      }
+    ],
+    "archive": [
+      {
+        "key": "cover",
+        "src": "/mob-portfolio/assets/images/changsha/cover-1600.jpg",
+        "href": "/mob-portfolio/assets/images/changsha/cover-1600.jpg",
+        "cap": "整体展台 · 咖啡区视角"
+      },
+      {
+        "key": "coffee-wide",
+        "src": "/mob-portfolio/assets/images/changsha/coffee-wide-1600.jpg",
+        "href": "/mob-portfolio/assets/images/changsha/coffee-wide-1600.jpg",
+        "cap": "蓝色场景侧视"
+      },
+      {
+        "key": "outdoor-side",
+        "src": "/mob-portfolio/assets/images/changsha/outdoor-side-1600.jpg",
+        "href": "/mob-portfolio/assets/images/changsha/outdoor-side-1600.jpg",
+        "cap": "户外主题展示面"
+      },
+      {
+        "key": "reverse",
+        "src": "/mob-portfolio/assets/images/changsha/reverse-1600.jpg",
+        "href": "/mob-portfolio/assets/images/changsha/reverse-1600.jpg",
+        "cap": "橙色展台鸟瞰"
+      },
+      {
+        "key": "plan",
+        "src": "/mob-portfolio/assets/images/changsha/plan-1600.jpg",
+        "href": "/mob-portfolio/assets/images/changsha/plan-1600.jpg",
+        "cap": "双面展台顶视布局"
+      },
+      {
+        "key": "coffee-vehicle",
+        "src": "/mob-portfolio/assets/images/changsha/coffee-vehicle-1600.jpg",
+        "href": "/mob-portfolio/assets/images/changsha/coffee-vehicle-1600.jpg",
+        "cap": "蓝色场景斜视"
+      },
+      {
+        "key": "outdoor-front",
+        "src": "/mob-portfolio/assets/images/changsha/outdoor-front-1600.jpg",
+        "href": "/mob-portfolio/assets/images/changsha/outdoor-front-1600.jpg",
+        "cap": "橙色车辆正视"
+      },
+      {
+        "key": "front",
+        "src": "/mob-portfolio/assets/images/changsha/front-1600.jpg",
+        "href": "/mob-portfolio/assets/images/changsha/front-1600.jpg",
+        "cap": "双车与接待区"
+      }
+    ]
+  },
+  "/mob-portfolio/preview-3d/local-cases/cadillac-outdoor-exhibition.html": {
+    "number": 21,
+    "title": "凯迪拉克1 区户外展",
+    "hero": {
+      "key": "01",
+      "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-outdoor-exhibition/01-1280.webp",
+      "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-outdoor-exhibition/01.png",
+      "cap": "户外展主视觉"
+    },
+    "chapters": [
+      {
+        "title": "户外车位",
+        "copy": "车辆分布于硬铺地面和独立的草坪底台。",
+        "pictures": [
+          {
+            "key": "02",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-outdoor-exhibition/02-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-outdoor-exhibition/02.jpg",
+            "cap": "硬铺场地上的车辆"
+          },
+          {
+            "key": "lawn",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-outdoor-exhibition/lawn-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-outdoor-exhibition/lawn.png",
+            "cap": "草坪底台上的车辆"
+          }
+        ],
+        "layout": "asymmetric"
+      },
+      {
+        "title": "帐篷与展车",
+        "copy": "小型三角帐篷与桌椅布置在橙色展车旁。",
+        "pictures": [
+          {
+            "key": "04",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-outdoor-exhibition/04-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-outdoor-exhibition/04.png",
+            "cap": "帐篷、桌椅与展车"
+          },
+          {
+            "key": "entry",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-outdoor-exhibition/entry-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-outdoor-exhibition/entry.jpg",
+            "cap": "室内靠窗展牌"
+          }
+        ],
+        "layout": "spread"
+      }
+    ],
+    "archive": [
+      {
+        "key": "01",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-outdoor-exhibition/01-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-outdoor-exhibition/01.png",
+        "cap": "户外展主视觉"
+      },
+      {
+        "key": "02",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-outdoor-exhibition/02-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-outdoor-exhibition/02.jpg",
+        "cap": "硬铺场地上的车辆"
+      },
+      {
+        "key": "lawn",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-outdoor-exhibition/lawn-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-outdoor-exhibition/lawn.png",
+        "cap": "草坪底台上的车辆"
+      },
+      {
+        "key": "entry",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-outdoor-exhibition/entry-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-outdoor-exhibition/entry.jpg",
+        "cap": "室内靠窗展牌"
+      },
+      {
+        "key": "04",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-outdoor-exhibition/04-480.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-outdoor-exhibition/04.png",
+        "cap": "帐篷、桌椅与展车"
+      }
+    ]
+  },
+  "/mob-portfolio/preview-3d/local-cases/xt5-phev-chongqing.html": {
+    "number": 22,
+    "title": "XT5 PHEV重庆试驾",
+    "hero": {
+      "key": "01",
+      "src": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/01-1280.webp",
+      "href": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/01.jpg",
+      "cap": "酒店展车主视觉"
+    },
+    "chapters": [
+      {
+        "title": "室内长廊与大厅",
+        "copy": "长廊上方分布着多块反光片状构件。",
+        "pictures": [
+          {
+            "key": "02",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/02-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/02.jpg",
+            "cap": "带顶面构件的长廊"
+          },
+          {
+            "key": "03",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/03-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/03.jpg",
+            "cap": "大厅"
+          }
+        ],
+        "layout": "asymmetric",
+        "reference": {
+          "src": "/mob-portfolio/assets/editorial/photos/mercedes-lights.jpg",
+          "title": "深色顶面下的点状悬灯",
+          "alt": "从下方看深色顶面，多盏小灯由细线悬下",
+          "credit": "Riturpd，未裁切",
+          "source": "https://commons.wikimedia.org/wiki/File:Mercedes_Benz_Museum_Lights.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "pair": "小灯挂在深色顶面下，散开的亮点让每一件悬挂物都能看清。",
+          "width": 960,
+          "height": 1201
+        }
+      },
+      {
+        "title": "室外车辆",
+        "pictures": [
+          {
+            "key": "terrace",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/terrace-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/terrace.jpg",
+            "cap": "露台上的灰色车"
+          },
+          {
+            "key": "backdrop",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/backdrop-1280.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/backdrop.jpg",
+            "cap": "背景板前的橙色车"
+          }
+        ],
+        "layout": "spread"
+      }
+    ],
+    "archive": [
+      {
+        "key": "01",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/01-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/01.jpg",
+        "cap": "酒店展车主视觉"
+      },
+      {
+        "key": "03",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/03-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/03.jpg",
+        "cap": "大厅"
+      },
+      {
+        "key": "05",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/05-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/05.jpg",
+        "cap": "建筑前车队"
+      },
+      {
+        "key": "04",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/04-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/04.jpg",
+        "cap": "几台车停在建筑入口外，蓝绿色旗帜沿车队两侧布置。"
+      },
+      {
+        "key": "06",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/06-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/06.jpg",
+        "cap": "橙色单车和立牌立在带城市背景的户外展示区。"
+      },
+      {
+        "key": "terrace",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/terrace-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/terrace.jpg",
+        "cap": "露台上的灰色车"
+      },
+      {
+        "key": "10",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/10-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/10.jpg",
+        "cap": "试驾区正面"
+      },
+      {
+        "key": "backdrop",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/backdrop-1280.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/backdrop.jpg",
+        "cap": "背景板前的橙色车"
+      },
+      {
+        "key": "02",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/02-480.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/xt5-phev-chongqing/02.jpg",
+        "cap": "带顶面构件的长廊"
+      }
+    ]
+  },
+  "/mob-portfolio/preview-3d/local-cases/cadillac-fengfan-outdoor.html": {
+    "number": 23,
+    "title": "凯迪拉克风范巡展室外版",
+    "hero": {
+      "key": "3",
+      "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/3-1600.webp",
+      "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/3.jpg",
+      "cap": "巡展主视觉方案渲染"
+    },
+    "chapters": [
+      {
+        "title": "室外车辆与背板",
+        "copy": "多辆车沿横向背板排开，两侧设红色竖向构件。",
+        "pictures": [
+          {
+            "key": "1",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/1-1600.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/1.jpg",
+            "cap": "室外展区全景"
+          },
+          {
+            "key": "5",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/5-1600.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/5.jpg",
+            "cap": "银色展车近景"
+          }
+        ],
+        "layout": "asymmetric"
+      },
+      {
+        "title": "室内桌椅与墙面图片",
+        "copy": "圆桌沿长形房间布置，墙面排列着大幅图片。",
+        "pictures": [
+          {
+            "key": "8",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/8-1600.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/8.jpg",
+            "cap": "室内桌椅视图一"
+          },
+          {
+            "key": "9",
+            "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/9-1600.webp",
+            "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/9.jpg",
+            "cap": "室内桌椅视图二"
+          }
+        ],
+        "layout": "spread"
+      }
+    ],
+    "archive": [
+      {
+        "key": "3",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/3-1600.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/3.jpg",
+        "cap": "巡展主视觉方案渲染"
+      },
+      {
+        "key": "1",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/1-1600.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/1.jpg",
+        "cap": "室外展区全景"
+      },
+      {
+        "key": "5",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/5-1600.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/5.jpg",
+        "cap": "银色展车近景"
+      },
+      {
+        "key": "6",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/6-1600.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/6.jpg",
+        "cap": "XT5 展位近景方案渲染"
+      },
+      {
+        "key": "11",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/11-1600.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/11.jpg",
+        "cap": "室外座席一侧方案渲染"
+      },
+      {
+        "key": "7",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/7-1600.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/7.jpg",
+        "cap": "展车旁的室外座席方案渲染"
+      },
+      {
+        "key": "8",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/8-1600.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/8.jpg",
+        "cap": "室内桌椅视图一"
+      },
+      {
+        "key": "9",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/9-1600.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/9.jpg",
+        "cap": "室内桌椅视图二"
+      },
+      {
+        "key": "4",
+        "src": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/4-480.webp",
+        "href": "/mob-portfolio/preview-3d/local-cases/assets/cadillac-fengfan-outdoor/4.jpg",
+        "cap": "透过宽幅玻璃能看到室内座席。红色竖板标出立面转折，外侧台阶与车旁立牌都在这个视角中可读。"
+      }
+    ]
+  },
+  "/mob-portfolio/preview-3d/local-cases/booth-collection.html": {
+    "number": 24,
+    "title": "展台设计合集",
+    "hero": {
+      "key": "154",
+      "src": "/mob-portfolio/preview-3d/case-media/booth-collection/154.jpg",
+      "href": "/mob-portfolio/preview-3d/case-media/booth-collection/154.jpg",
+      "cap": "BUNGE · 悬置网面方案渲染"
+    },
+    "chapters": [
+      {
+        "title": "方形顶框",
+        "copy": "顶框由细柱支撑，展台临外的侧面敞开。",
+        "pictures": [
+          {
+            "key": "145",
+            "src": "/mob-portfolio/preview-3d/case-media/booth-collection/145.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/booth-collection/145.jpg",
+            "cap": "方形顶框展台斜视"
+          },
+          {
+            "key": "140",
+            "src": "/mob-portfolio/preview-3d/case-media/booth-collection/140.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/booth-collection/140.jpg",
+            "cap": "方形顶框展台正视"
+          }
+        ],
+        "layout": "asymmetric"
+      },
+      {
+        "title": "展台的两种顶部轮廓",
+        "pictures": [
+          {
+            "key": "143",
+            "src": "/mob-portfolio/preview-3d/case-media/booth-collection/143.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/booth-collection/143.jpg",
+            "cap": "圆环顶构展台"
+          },
+          {
+            "key": "142",
+            "src": "/mob-portfolio/preview-3d/case-media/booth-collection/142.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/booth-collection/142.jpg",
+            "cap": "蓝色灯带展台"
+          },
+          {
+            "key": "155",
+            "src": "/mob-portfolio/preview-3d/case-media/booth-collection/155-480.webp",
+            "href": "/mob-portfolio/preview-3d/case-media/booth-collection/155.jpg",
+            "cap": "亚辉龙 · 折线门架"
+          }
+        ],
+        "layout": "paired",
+        "copy": "双环悬在展台上方。亚辉龙展位的几道折线从支撑处伸出，尖角朝向通道。",
+        "reference": {
+          "src": "/mob-portfolio/assets/editorial/photos/vitra-angle.jpg",
+          "title": "伸出立面的斜檐",
+          "alt": "仰视 Vitra 消防站悬挑的尖角，斜檐底面与蓝天相接",
+          "credit": "Andreas Schwarzkopf，未裁切",
+          "source": "https://commons.wikimedia.org/wiki/File:Vitra_Feuerwehrhaus_von_Zaha_Hadid_in_Weil_am_Rhein.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "pair": "仰视能看清斜边怎样伸出立面，收成一个尖角。",
+          "width": 960,
+          "height": 1280
+        }
+      },
+      {
+        "title": "紫色灯带与屏面",
+        "copy": "紫色灯带沿顶部桁架布置，中央设有宽幅屏幕。",
+        "pictures": [
+          {
+            "key": "153",
+            "src": "/mob-portfolio/preview-3d/case-media/booth-collection/153.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/booth-collection/153.jpg",
+            "cap": "紫光展台斜视"
+          },
+          {
+            "key": "152",
+            "src": "/mob-portfolio/preview-3d/case-media/booth-collection/152.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/booth-collection/152.jpg",
+            "cap": "紫光展台正视"
+          }
+        ],
+        "layout": "asymmetric"
+      }
+    ],
+    "archive": [
+      {
+        "key": "154",
+        "src": "/mob-portfolio/preview-3d/case-media/booth-collection/154.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/booth-collection/154.jpg",
+        "cap": "BUNGE · 悬置网面方案渲染"
+      },
+      {
+        "key": "146",
+        "src": "/mob-portfolio/preview-3d/case-media/booth-collection/146.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/booth-collection/146.jpg",
+        "cap": "中国电信 · 展馆现场现场照片"
+      },
+      {
+        "key": "140",
+        "src": "/mob-portfolio/preview-3d/case-media/booth-collection/140.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/booth-collection/140.jpg",
+        "cap": "方形顶框展台正视"
+      },
+      {
+        "key": "145",
+        "src": "/mob-portfolio/preview-3d/case-media/booth-collection/145.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/booth-collection/145.jpg",
+        "cap": "方形顶框展台斜视"
+      },
+      {
+        "key": "141",
+        "src": "/mob-portfolio/preview-3d/case-media/booth-collection/141.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/booth-collection/141.jpg",
+        "cap": "龙华 · 放射状顶灯方案渲染"
+      },
+      {
+        "key": "142",
+        "src": "/mob-portfolio/preview-3d/case-media/booth-collection/142.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/booth-collection/142.jpg",
+        "cap": "蓝色灯带展台"
+      },
+      {
+        "key": "143",
+        "src": "/mob-portfolio/preview-3d/case-media/booth-collection/143.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/booth-collection/143.jpg",
+        "cap": "圆环顶构展台"
+      },
+      {
+        "key": "149",
+        "src": "/mob-portfolio/preview-3d/case-media/booth-collection/149.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/booth-collection/149.jpg",
+        "cap": "太阳马戏娱乐集团 · 对称展墙方案渲染"
+      },
+      {
+        "key": "152",
+        "src": "/mob-portfolio/preview-3d/case-media/booth-collection/152.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/booth-collection/152.jpg",
+        "cap": "紫光展台正视"
+      },
+      {
+        "key": "153",
+        "src": "/mob-portfolio/preview-3d/case-media/booth-collection/153.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/booth-collection/153.jpg",
+        "cap": "紫光展台斜视"
+      },
+      {
+        "key": "144",
+        "src": "/mob-portfolio/preview-3d/case-media/booth-collection/144-480.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/booth-collection/144.jpg",
+        "cap": "临通道的开放转角"
+      },
+      {
+        "key": "155",
+        "src": "/mob-portfolio/preview-3d/case-media/booth-collection/155-480.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/booth-collection/155.jpg",
+        "cap": "亚辉龙 · 折线门架"
+      }
+    ]
+  },
+  "/mob-portfolio/preview-3d/local-cases/mclaren-60.html": {
+    "number": 25,
+    "title": "迈凯伦 60 周年活动",
+    "hero": {
+      "key": "27",
+      "src": "/mob-portfolio/preview-3d/case-media/mclaren-60/27.jpg",
+      "href": "/mob-portfolio/preview-3d/case-media/mclaren-60/27.jpg",
+      "cap": "迈凯伦 60 周年活动 · 全景"
+    },
+    "chapters": [
+      {
+        "title": "车辆与灯带",
+        "copy": "橙色车旁分布竖向灯带，绿色场景中车在两排亮面之间。",
+        "pictures": [
+          {
+            "key": "29",
+            "src": "/mob-portfolio/preview-3d/case-media/mclaren-60/29.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/mclaren-60/29.jpg",
+            "cap": "橙光展车"
+          },
+          {
+            "key": "26",
+            "src": "/mob-portfolio/preview-3d/case-media/mclaren-60/26.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/mclaren-60/26.jpg",
+            "cap": "绿光展车"
+          }
+        ],
+        "layout": "asymmetric",
+        "reference": {
+          "src": "/mob-portfolio/assets/editorial/photos/blue-door.jpg",
+          "title": "沿纵深排列的直角灯带",
+          "alt": "暗色长廊内左右交错、从墙折向顶面的细灯带",
+          "credit": "KC Shum，未裁切",
+          "source": "https://unsplash.com/photos/a-long-hallway-with-a-blue-door-in-the-middle-of-it-LBxJhyN5_Sg",
+          "license": "Unsplash License",
+          "licenseUrl": "https://unsplash.com/license",
+          "pair": "直角灯带从墙面折向顶部，沿纵深重复排列。",
+          "width": 960,
+          "height": 1279
+        }
+      },
+      {
+        "title": "圆形背景",
+        "copy": "绿色圆形画面在车辆后方，两侧是橙色线条。",
+        "pictures": [
+          {
+            "key": "28",
+            "src": "/mob-portfolio/preview-3d/case-media/mclaren-60/28.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/mclaren-60/28.jpg",
+            "cap": "圆形背景与车辆"
+          }
+        ],
+        "layout": "single"
+      }
+    ],
+    "archive": [
+      {
+        "key": "27",
+        "src": "/mob-portfolio/preview-3d/case-media/mclaren-60/27.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/mclaren-60/27.jpg",
+        "cap": "迈凯伦 60 周年活动 · 全景"
+      },
+      {
+        "key": "28",
+        "src": "/mob-portfolio/preview-3d/case-media/mclaren-60/28.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/mclaren-60/28.jpg",
+        "cap": "圆形背景与车辆"
+      },
+      {
+        "key": "26",
+        "src": "/mob-portfolio/preview-3d/case-media/mclaren-60/26.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/mclaren-60/26.jpg",
+        "cap": "绿光展车"
+      },
+      {
+        "key": "29",
+        "src": "/mob-portfolio/preview-3d/case-media/mclaren-60/29-480.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/mclaren-60/29.jpg",
+        "cap": "橙光展车"
+      }
+    ]
+  },
+  "/mob-portfolio/preview-3d/local-cases/volvo-service-skills.html": {
+    "number": 26,
+    "title": "VOLVO 服务技能大赛",
+    "hero": {
+      "key": "44",
+      "src": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/44.jpg",
+      "href": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/44.jpg",
+      "cap": "VOLVO 服务技能大赛 · 全景"
+    },
+    "chapters": [
+      {
+        "title": "舞台与座席",
+        "copy": "舞台上方悬挂多面屏幕，下方座席分区排列。",
+        "pictures": [
+          {
+            "key": "40",
+            "src": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/40.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/40.jpg",
+            "cap": "全场与上方屏幕"
+          },
+          {
+            "key": "42",
+            "src": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/42.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/42.jpg",
+            "cap": "舞台正视"
+          }
+        ],
+        "layout": "asymmetric"
+      },
+      {
+        "title": "舞台出入口",
+        "copy": "舞台出入口位于 VOLVO 字样下方，两侧红色背景面向两边展开。",
+        "pictures": [
+          {
+            "key": "49",
+            "src": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/49.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/49.jpg",
+            "cap": "舞台出入口"
+          },
+          {
+            "key": "50",
+            "src": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/50.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/50.jpg",
+            "cap": "带折线灯带的舞台视图"
+          }
+        ],
+        "layout": "spread",
+        "reference": {
+          "src": "/mob-portfolio/assets/editorial/photos/p7-redstage.jpg",
+          "title": "红色舞台背景中的中央暗口",
+          "alt": "正面看向红色舞台背景，中央矩形暗部两边各有斜射的灯光",
+          "credit": "Ivan Lom，未裁切",
+          "source": "https://unsplash.com/photos/red-and-black-stage-with-red-lights-A5jPafyJPzU",
+          "license": "Unsplash License",
+          "licenseUrl": "https://unsplash.com/license",
+          "pair": "在正面构图里，横向亮起的红色面围住中央深色矩形，两侧灯束落到台面。",
+          "width": 960,
+          "height": 540
+        }
+      },
+      {
+        "title": "展车与灯光画面",
+        "pictures": [
+          {
+            "key": "32",
+            "src": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/32.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/32.jpg",
+            "cap": "车辆、品牌字样与黄色机械臂"
+          },
+          {
+            "key": "33",
+            "src": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/33.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/33.jpg",
+            "cap": "座椅及灯光场景"
+          }
+        ],
+        "layout": "asymmetric"
+      }
+    ],
+    "archive": [
+      {
+        "key": "44",
+        "src": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/44.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/44.jpg",
+        "cap": "VOLVO 服务技能大赛 · 全景"
+      },
+      {
+        "key": "40",
+        "src": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/40.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/40.jpg",
+        "cap": "全场与上方屏幕"
+      },
+      {
+        "key": "42",
+        "src": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/42.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/42.jpg",
+        "cap": "舞台正视"
+      },
+      {
+        "key": "41",
+        "src": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/41.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/41.jpg",
+        "cap": "竖向光柱"
+      },
+      {
+        "key": "47",
+        "src": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/47.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/47.jpg",
+        "cap": "中央台阶"
+      },
+      {
+        "key": "50",
+        "src": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/50.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/50.jpg",
+        "cap": "带折线灯带的舞台视图"
+      },
+      {
+        "key": "51",
+        "src": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/51.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/51.jpg",
+        "cap": "侧席视角"
+      },
+      {
+        "key": "48",
+        "src": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/48.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/48.jpg",
+        "cap": "红色灯列"
+      },
+      {
+        "key": "49",
+        "src": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/49.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/49.jpg",
+        "cap": "舞台出入口"
+      },
+      {
+        "key": "32",
+        "src": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/32.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/32.jpg",
+        "cap": "车辆、品牌字样与黄色机械臂"
+      },
+      {
+        "key": "33",
+        "src": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/33.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/33.jpg",
+        "cap": "座椅及灯光场景"
+      },
+      {
+        "key": "34",
+        "src": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/34.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/34.jpg",
+        "cap": "展墙之间的通道"
+      },
+      {
+        "key": "43",
+        "src": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/43-480.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/volvo-service-skills/43.jpg",
+        "cap": "两翼束光照向中央"
+      }
+    ]
+  },
+  "/mob-portfolio/preview-3d/local-cases/em90-tasting.html": {
+    "number": 27,
+    "title": "EM90 品鉴会",
+    "hero": {
+      "key": "68",
+      "src": "/mob-portfolio/preview-3d/case-media/em90-tasting/68.jpg",
+      "href": "/mob-portfolio/preview-3d/case-media/em90-tasting/68.jpg",
+      "cap": "EM90 品鉴会 · 主视觉"
+    },
+    "chapters": [
+      {
+        "title": "圆形舞台",
+        "copy": "圆形台阶前后有高差，展车位于后方屏幕前。",
+        "pictures": [
+          {
+            "key": "59",
+            "src": "/mob-portfolio/preview-3d/case-media/em90-tasting/59.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/em90-tasting/59.jpg",
+            "cap": "圆形舞台正视"
+          },
+          {
+            "key": "60",
+            "src": "/mob-portfolio/preview-3d/case-media/em90-tasting/60.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/em90-tasting/60.jpg",
+            "cap": "蓝色座席"
+          }
+        ],
+        "layout": "asymmetric"
+      },
+      {
+        "title": "白色空间",
+        "copy": "白色展区顶面由成排条状构件组成。",
+        "pictures": [
+          {
+            "key": "54",
+            "src": "/mob-portfolio/preview-3d/case-media/em90-tasting/54.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/em90-tasting/54.jpg",
+            "cap": "带条状顶面的白色展厅"
+          },
+          {
+            "key": "55",
+            "src": "/mob-portfolio/preview-3d/case-media/em90-tasting/55.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/em90-tasting/55.jpg",
+            "cap": "弧形墙面的展车区"
+          }
+        ],
+        "layout": "spread",
+        "reference": {
+          "src": "/mob-portfolio/assets/editorial/photos/slats-a.jpg",
+          "title": "平行条板顶的近照",
+          "alt": "屋顶下平行排列的木条及条间间隙",
+          "credit": "Adrien Olichon，未裁切",
+          "source": "https://unsplash.com/photos/a-close-up-of-a-wooden-slatted-ceiling-1s7NpfeTKQI",
+          "license": "Unsplash License",
+          "licenseUrl": "https://unsplash.com/license",
+          "pair": "用近景对照顶部条板的重复排列和间隔。",
+          "width": 960,
+          "height": 639
+        }
+      },
+      {
+        "title": "暖光空间",
+        "pictures": [
+          {
+            "key": "66",
+            "src": "/mob-portfolio/preview-3d/case-media/em90-tasting/66.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/em90-tasting/66.jpg",
+            "cap": "长桌及后方展车"
+          },
+          {
+            "key": "67",
+            "src": "/mob-portfolio/preview-3d/case-media/em90-tasting/67.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/em90-tasting/67.jpg",
+            "cap": "深色空间里的陈列"
+          }
+        ],
+        "layout": "asymmetric"
+      }
+    ],
+    "archive": [
+      {
+        "key": "68",
+        "src": "/mob-portfolio/preview-3d/case-media/em90-tasting/68.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/em90-tasting/68.jpg",
+        "cap": "EM90 品鉴会 · 主视觉"
+      },
+      {
+        "key": "55",
+        "src": "/mob-portfolio/preview-3d/case-media/em90-tasting/55.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/em90-tasting/55.jpg",
+        "cap": "弧形墙面的展车区"
+      },
+      {
+        "key": "56",
+        "src": "/mob-portfolio/preview-3d/case-media/em90-tasting/56.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/em90-tasting/56.jpg",
+        "cap": "展车侧面"
+      },
+      {
+        "key": "66",
+        "src": "/mob-portfolio/preview-3d/case-media/em90-tasting/66.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/em90-tasting/66.jpg",
+        "cap": "长桌及后方展车"
+      },
+      {
+        "key": "67",
+        "src": "/mob-portfolio/preview-3d/case-media/em90-tasting/67.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/em90-tasting/67.jpg",
+        "cap": "深色空间里的陈列"
+      },
+      {
+        "key": "59",
+        "src": "/mob-portfolio/preview-3d/case-media/em90-tasting/59.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/em90-tasting/59.jpg",
+        "cap": "圆形舞台正视"
+      },
+      {
+        "key": "60",
+        "src": "/mob-portfolio/preview-3d/case-media/em90-tasting/60.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/em90-tasting/60.jpg",
+        "cap": "蓝色座席"
+      },
+      {
+        "key": "61",
+        "src": "/mob-portfolio/preview-3d/case-media/em90-tasting/61.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/em90-tasting/61.jpg",
+        "cap": "两侧屏幕"
+      },
+      {
+        "key": "62",
+        "src": "/mob-portfolio/preview-3d/case-media/em90-tasting/62.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/em90-tasting/62.jpg",
+        "cap": "顶灯开启"
+      },
+      {
+        "key": "63",
+        "src": "/mob-portfolio/preview-3d/case-media/em90-tasting/63.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/em90-tasting/63.jpg",
+        "cap": "红色灯光场景"
+      },
+      {
+        "key": "54",
+        "src": "/mob-portfolio/preview-3d/case-media/em90-tasting/54-480.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/em90-tasting/54.jpg",
+        "cap": "带条状顶面的白色展厅"
+      }
+    ]
+  },
+  "/mob-portfolio/preview-3d/local-cases/neta-europe.html": {
+    "number": 28,
+    "title": "NETA 欧洲发布会",
+    "hero": {
+      "key": "71",
+      "src": "/mob-portfolio/preview-3d/case-media/neta-europe/71.jpg",
+      "href": "/mob-portfolio/preview-3d/case-media/neta-europe/71.jpg",
+      "cap": "NETA 欧洲发布会 · 主视觉"
+    },
+    "chapters": [
+      {
+        "title": "舞台屏幕与竖框",
+        "copy": "两块宽屏分向舞台两侧，另一张图中是成排的小型亮框。",
+        "pictures": [
+          {
+            "key": "72",
+            "src": "/mob-portfolio/preview-3d/case-media/neta-europe/72.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/neta-europe/72.jpg",
+            "cap": "双屏舞台"
+          },
+          {
+            "key": "73",
+            "src": "/mob-portfolio/preview-3d/case-media/neta-europe/73.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/neta-europe/73.jpg",
+            "cap": "品牌字样与竖框"
+          }
+        ],
+        "layout": "asymmetric"
+      },
+      {
+        "title": "展车灯线与俯视布局",
+        "copy": "蓝色竖灯分列车两侧，地面两道亮线延伸至车前。",
+        "pictures": [
+          {
+            "key": "74",
+            "src": "/mob-portfolio/preview-3d/case-media/neta-europe/74.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/neta-europe/74.jpg",
+            "cap": "车头与蓝色灯线"
+          },
+          {
+            "key": "75",
+            "src": "/mob-portfolio/preview-3d/case-media/neta-europe/75.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/neta-europe/75.jpg",
+            "cap": "展台布局俯视"
+          }
+        ],
+        "layout": "spread",
+        "reference": {
+          "src": "/mob-portfolio/assets/editorial/photos/tunnel.jpg",
+          "title": "贴地的平行引导光线",
+          "alt": "昏暗通道里沿边向远端延伸的蓝色平行光线",
+          "credit": "Jahanzeb Ahsan，未裁切",
+          "source": "https://unsplash.com/photos/a-futuristic-tunnel-with-blue-neon-light-streaks-r2C4t1Ry8eg",
+          "license": "Unsplash License",
+          "licenseUrl": "https://unsplash.com/license",
+          "pair": "两条贴地光线沿同一方向延伸，在暗背景里交代纵深。",
+          "width": 960,
+          "height": 588
+        }
+      }
+    ],
+    "archive": [
+      {
+        "key": "71",
+        "src": "/mob-portfolio/preview-3d/case-media/neta-europe/71.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/neta-europe/71.jpg",
+        "cap": "NETA 欧洲发布会 · 主视觉"
+      },
+      {
+        "key": "72",
+        "src": "/mob-portfolio/preview-3d/case-media/neta-europe/72.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/neta-europe/72.jpg",
+        "cap": "双屏舞台"
+      },
+      {
+        "key": "73",
+        "src": "/mob-portfolio/preview-3d/case-media/neta-europe/73.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/neta-europe/73.jpg",
+        "cap": "品牌字样与竖框"
+      },
+      {
+        "key": "75",
+        "src": "/mob-portfolio/preview-3d/case-media/neta-europe/75.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/neta-europe/75.jpg",
+        "cap": "展台布局俯视"
+      },
+      {
+        "key": "74",
+        "src": "/mob-portfolio/preview-3d/case-media/neta-europe/74-480.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/neta-europe/74.jpg",
+        "cap": "车头与蓝色灯线"
+      }
+    ]
+  },
+  "/mob-portfolio/preview-3d/local-cases/realistic-scenes.html": {
+    "number": 29,
+    "title": "写实场景",
+    "hero": {
+      "key": "161",
+      "src": "/mob-portfolio/preview-3d/case-media/realistic-scenes/161.jpg",
+      "href": "/mob-portfolio/preview-3d/case-media/realistic-scenes/161.jpg",
+      "cap": "写实场景 · 主视觉"
+    },
+    "chapters": [
+      {
+        "title": "室内展车",
+        "copy": "黄色车辆置于重复的顶面网格与柱列下。",
+        "pictures": [
+          {
+            "key": "163",
+            "src": "/mob-portfolio/preview-3d/case-media/realistic-scenes/163.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/realistic-scenes/163.jpg",
+            "cap": "黄色展车侧视"
+          },
+          {
+            "key": "162",
+            "src": "/mob-portfolio/preview-3d/case-media/realistic-scenes/162.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/realistic-scenes/162.jpg",
+            "cap": "黄色展车另一侧视图"
+          }
+        ],
+        "layout": "asymmetric",
+        "reference": {
+          "src": "/mob-portfolio/assets/editorial/photos/grid-declan.jpg",
+          "title": "柱与格状天窗",
+          "alt": "混凝土柱上方排列着矩形天窗",
+          "credit": "Declan Sun，未裁切",
+          "source": "https://unsplash.com/photos/dark-interior-with-a-concrete-column-and-grid-of-skylights-ZmF_a1INQ-g",
+          "license": "Unsplash License",
+          "licenseUrl": "https://unsplash.com/license",
+          "pair": "近照可见顶光被分成规则方格，立柱与顶格相接。",
+          "width": 1050,
+          "height": 1400
+        }
+      },
+      {
+        "title": "林间车辆",
+        "pictures": [
+          {
+            "key": "160",
+            "src": "/mob-portfolio/preview-3d/case-media/realistic-scenes/160.jpg",
+            "href": "/mob-portfolio/preview-3d/case-media/realistic-scenes/160.jpg",
+            "cap": "林道上的绿色车辆"
+          }
+        ],
+        "layout": "single"
+      }
+    ],
+    "archive": [
+      {
+        "key": "161",
+        "src": "/mob-portfolio/preview-3d/case-media/realistic-scenes/161.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/realistic-scenes/161.jpg",
+        "cap": "写实场景 · 主视觉"
+      },
+      {
+        "key": "162",
+        "src": "/mob-portfolio/preview-3d/case-media/realistic-scenes/162.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/realistic-scenes/162.jpg",
+        "cap": "黄色展车另一侧视图"
+      },
+      {
+        "key": "160",
+        "src": "/mob-portfolio/preview-3d/case-media/realistic-scenes/160.jpg",
+        "href": "/mob-portfolio/preview-3d/case-media/realistic-scenes/160.jpg",
+        "cap": "林道上的绿色车辆"
+      },
+      {
+        "key": "163",
+        "src": "/mob-portfolio/preview-3d/case-media/realistic-scenes/163-480.webp",
+        "href": "/mob-portfolio/preview-3d/case-media/realistic-scenes/163.jpg",
+        "cap": "黄色展车侧视"
+      }
+    ]
+  },
+  "/mob-portfolio/hailar-ice-drive.html": {
+    "number": 6,
+    "hailarReference": {
+      "src": "/mob-portfolio/assets/editorial/photos/harbin-ice.jpg",
+      "title": "哈尔滨冰雕的冰块接缝",
+      "alt": "冰砌拱形开口两侧的透光方块与接缝",
+      "credit": "Fredrik Rubensson，未裁切",
+      "source": "https://commons.wikimedia.org/wiki/File:Ice_sculptures_in_harbin_(8373352158).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "pair": "近照保留叠冰的方块边缘与透光接缝。",
+      "width": 960,
+      "height": 638
+    }
+  }
+}
