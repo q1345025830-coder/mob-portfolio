@@ -317,8 +317,8 @@
         "pictures": [
           {
             "key": "phev-3",
-            "src": "/mob-portfolio/review/media/phev-3-480.webp",
-            "href": "/mob-portfolio/review/media/phev-3-480.webp",
+            "src": "/mob-portfolio/review/media/phev-3-1600.webp",
+            "href": "/mob-portfolio/review/media/phev-3-1600.webp",
             "cap": "展车侧前方视图"
           }
         ],
@@ -329,8 +329,8 @@
         "pictures": [
           {
             "key": "phev-4",
-            "src": "/mob-portfolio/review/media/phev-4-480.webp",
-            "href": "/mob-portfolio/review/media/phev-4-480.webp",
+            "src": "/mob-portfolio/review/media/phev-4-1600.webp",
+            "href": "/mob-portfolio/review/media/phev-4-1600.webp",
             "cap": "展车正视"
           }
         ],
@@ -604,20 +604,32 @@
         "pictures": [
           {
             "key": "new-year-2",
-            "src": "/mob-portfolio/review/media/new-year-2-480.webp",
-            "href": "/mob-portfolio/review/media/new-year-2-480.webp",
+            "src": "/mob-portfolio/review/media/new-year-2-1600.webp",
+            "href": "/mob-portfolio/review/media/new-year-2-1600.webp",
             "cap": "红色圆形摆件"
           }
         ],
-        "layout": "single"
+        "layout": "single",
+        "reference": {
+          "src": "/mob-portfolio/preview-3d/research/new-year-pexels-6942302.webp",
+          "title": "顶圈与吊杆",
+          "alt": "顶圈与吊杆",
+          "pair": "竖杆从圆形顶沿垂下，马形挂件之间留有空隙。",
+          "credit": "Daniel Eliashevsky",
+          "source": "https://www.pexels.com/photo/illuminated-carousel-with-horses-in-amusement-park-at-night-6942302/",
+          "license": "Pexels License",
+          "licenseUrl": "https://www.pexels.com/license/",
+          "width": 1050,
+          "height": 700
+        }
       },
       {
         "title": "展车旁的摆件",
         "pictures": [
           {
             "key": "new-year-3",
-            "src": "/mob-portfolio/review/media/new-year-3-480.webp",
-            "href": "/mob-portfolio/review/media/new-year-3-480.webp",
+            "src": "/mob-portfolio/review/media/new-year-3-1600.webp",
+            "href": "/mob-portfolio/review/media/new-year-3-1600.webp",
             "cap": "展车旁的红色摆件"
           }
         ],
@@ -946,13 +958,13 @@
         "pictures": [
           {
             "key": "jun-plan",
-            "src": "/mob-portfolio/preview-3d/case-media/retail/jun-plan-480.webp",
+            "src": "/mob-portfolio/preview-3d/case-media/retail/jun-plan-960.webp",
             "href": "/mob-portfolio/preview-3d/case-media/retail/jun-plan.jpg",
             "cap": "展台俯视"
           },
           {
             "key": "jun-front",
-            "src": "/mob-portfolio/preview-3d/case-media/retail/jun-front-480.webp",
+            "src": "/mob-portfolio/preview-3d/case-media/retail/jun-front-960.webp",
             "href": "/mob-portfolio/preview-3d/case-media/retail/jun-front.jpg",
             "cap": "展台正视"
           }
@@ -983,13 +995,13 @@
         "pictures": [
           {
             "key": "sep-front-left",
-            "src": "/mob-portfolio/preview-3d/case-media/retail/sep-front-left-480.webp",
+            "src": "/mob-portfolio/preview-3d/case-media/retail/sep-front-left-960.webp",
             "href": "/mob-portfolio/preview-3d/case-media/retail/sep-front-left.jpg",
             "cap": "带背板的展台"
           },
           {
             "key": "sep-reception",
-            "src": "/mob-portfolio/preview-3d/case-media/retail/sep-reception-480.webp",
+            "src": "/mob-portfolio/preview-3d/case-media/retail/sep-reception-960.webp",
             "href": "/mob-portfolio/preview-3d/case-media/retail/sep-reception.jpg",
             "cap": "展台及白色高台"
           }
@@ -1359,8 +1371,8 @@
         "pictures": [
           {
             "key": "anniversary-3",
-            "src": "/mob-portfolio/review/media/anniversary-3-480.webp",
-            "href": "/mob-portfolio/review/media/anniversary-3-480.webp",
+            "src": "/mob-portfolio/review/media/anniversary-3-1600.webp",
+            "href": "/mob-portfolio/review/media/anniversary-3-1600.webp",
             "cap": "车辆正视"
           }
         ],
@@ -1384,14 +1396,14 @@
         "pictures": [
           {
             "key": "anniversary-2",
-            "src": "/mob-portfolio/review/media/anniversary-2-480.webp",
-            "href": "/mob-portfolio/review/media/anniversary-2-480.webp",
+            "src": "/mob-portfolio/review/media/anniversary-2-1600.webp",
+            "href": "/mob-portfolio/review/media/anniversary-2-1600.webp",
             "cap": "暖色展示组视图一"
           },
           {
             "key": "anniversary-4",
-            "src": "/mob-portfolio/review/media/anniversary-4-480.webp",
-            "href": "/mob-portfolio/review/media/anniversary-4-480.webp",
+            "src": "/mob-portfolio/review/media/anniversary-4-1600.webp",
+            "href": "/mob-portfolio/review/media/anniversary-4-1600.webp",
             "cap": "暖色展示组视图二"
           }
         ],
@@ -1604,8 +1616,8 @@
         "pictures": [
           {
             "key": "yangshuo-2",
-            "src": "/mob-portfolio/review/media/yangshuo-2-480.webp",
-            "href": "/mob-portfolio/review/media/yangshuo-2-480.webp",
+            "src": "/mob-portfolio/review/media/yangshuo-2-1600.webp",
+            "href": "/mob-portfolio/review/media/yangshuo-2-1600.webp",
             "cap": "阳朔场地外景"
           }
         ],
@@ -1616,8 +1628,8 @@
         "pictures": [
           {
             "key": "yangshuo-4",
-            "src": "/mob-portfolio/review/media/yangshuo-4-480.webp",
-            "href": "/mob-portfolio/review/media/yangshuo-4-480.webp",
+            "src": "/mob-portfolio/review/media/yangshuo-4-1600.webp",
+            "href": "/mob-portfolio/review/media/yangshuo-4-1600.webp",
             "cap": "黄色盒体及内部陈列"
           }
         ],
@@ -1703,7 +1715,19 @@
             "cap": "圆盘近景二"
           }
         ],
-        "layout": "spread"
+        "layout": "spread",
+        "reference": {
+          "src": "/mob-portfolio/preview-3d/research/ferrofluid-17-spikes.webp",
+          "title": "圆盘上的尖峰",
+          "alt": "圆盘上的尖峰",
+          "pair": "黑色尖峰聚在圆盘中央，峰面留有细窄的高光。",
+          "credit": "Error406 · Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Ferrofluid17spike.JPG",
+          "license": "公有领域",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Ferrofluid17spike.JPG#Licensing",
+          "width": 950,
+          "height": 633
+        }
       },
       {
         "title": "深色屏面",

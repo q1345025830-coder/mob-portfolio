@@ -108,6 +108,9 @@
     const currentArchive=existing?.querySelectorAll('img').length;
     const cover=hero.querySelector('img');
     if(cover) {
+      const width = {'booth-collection':1280,'mclaren-60':1280,'volvo-service-skills':568,'em90-tasting':1280,'neta-europe':1050,'realistic-scenes':1280};
+      const cap = width[document.documentElement.dataset.mobProject];
+      if(cap) cover.closest('.case-hero')?.style.setProperty('--cover-size', cap+'px');
       const restoreCover=()=>{
         if(cover.dataset.mobCoverRestored)return;
         cover.dataset.mobCoverRestored='true';
@@ -150,6 +153,14 @@
         }
       });
       const img=make('img');
+      if(!archive) img.addEventListener('load',()=>{
+        const max = img.naturalWidth;
+        frame.style.setProperty('--work-size','min('+max+'px,'+(95*max/img.naturalHeight).toFixed(2)+'svh)');
+        const group=frame.closest('.mob-narrative-chapter');
+        if(!group || group.classList.contains('mob-narrative-paired') || frame.previousElementSibling) return;
+        if(img.naturalHeight >= img.naturalWidth) group.classList.add('mob-tall');
+        else if(max < 850) group.classList.add('mob-compact');
+      },{once:true});
       img.src=item.src;
       img.alt=item.cap;
       img.loading='lazy';

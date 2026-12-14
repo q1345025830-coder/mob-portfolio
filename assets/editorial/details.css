@@ -64,3 +64,59 @@ html[data-mob-editorial] main [hidden] { display: none !important; }
 }
 .mob-photography > figcaption{display:block;min-width:0;margin:0;padding:0}
 .mob-photography-credit a{display:inline;background:transparent;color:inherit;padding:0;border:0;font:inherit}
+
+/* Portfolio stories only. Keep long captions on the reading grid. */
+main:has(.mob-narrative,.cz-case,.hailar-intro) :is(h1,h2,h3,[id],.mob-narrative-chapter,.mob-narrative-heading,.edit-copy) {scroll-margin-top:calc(92px + env(safe-area-inset-top))}
+main .mob-narrative .mob-narrative-image {width:min(100%,var(--work-size,1600px));max-width:var(--work-size,1600px)}
+main .mob-narrative .mob-narrative-image img {height:auto;object-fit:contain;max-height:95svh}
+main .mob-narrative .mob-narrative-images{align-items:end}
+main .mob-narrative-single .mob-narrative-images .mob-narrative-image {margin-inline:auto}
+main .mob-narrative .mob-photography{width:min(100%,676px);grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(14px,2vw,32px);margin-left:auto}
+main .mob-narrative .mob-photography h4 {font-size:clamp(16px,1.2vw,21px)}
+main .mob-narrative .mob-photography img {max-height:285px}
+main .case-screen:has(+.case-paper .mob-narrative) .hero img {object-fit:contain}
+html body main .case-hero .hero-figure :is(a.media-link,picture,img){height:auto!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important}
+html body main .case-hero .hero-figure img {position:static!important;display:block;width:100%}
+@media(min-width:761px){
+ main:has(.mob-narrative) {--wide:min(94vw,1600px)}
+ body main .mob-narrative{width:var(--wide);max-width:none;margin-inline:calc((100% - var(--wide))/2)}
+ main .mob-narrative .mob-narrative-single .mob-narrative-images{width:100%;margin-inline:auto}
+ main .mob-narrative .mob-narrative-images {grid-template-columns:minmax(0,2.25fr) minmax(0,1fr)}
+ main .mob-narrative .mob-narrative-paired .mob-narrative-images {grid-template-columns:repeat(3,minmax(0,1fr))}
+ main .mob-narrative .mob-compact .mob-narrative-images {grid-template-columns:repeat(2,minmax(0,1fr));width:min(100%,1160px);margin-inline:auto}
+ main .mob-narrative .mob-tall .mob-narrative-images {grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+ main .mob-narrative .mob-narrative-heading {width:100%;max-width:none}
+ html body main .case-hero.shell:has(.hero-figure){width:min(94vw,var(--cover-size,1600px));max-width:none;margin-inline:auto}
+ html body main .case-hero .hero-figure{width:100%;max-width:none}
+ html body main .case-hero.shell .hero-title h1 {font-size:clamp(42px,5vw,78px);line-height:1.09}
+ html body main .case-hero .hero-title {padding-block:24px}
+ html body .shell:has(>main .opening-view):not(:has(.hailar-intro)){width:min(94vw,1600px);max-width:none;padding-inline:0}
+ html body main.shell:has(.mob-narrative){width:min(94vw,1280px);max-width:none}
+ html body main .case-story:has(.hailar-intro) .opening-view,main .hailar-intro,main .hailar-highlights{width:100%}
+ main .hailar-highlights .hailar-feature:not(.hailar-feature--warm){width:min(100%,1280px)}
+ main .case-screen:has(+.case-paper .mob-narrative){height:auto;width:min(100%,1600px);margin:auto}
+ main .case-screen:has(+.case-paper .mob-narrative) :is(.hero,.image-open,picture,img){height:auto;display:block}
+}
+@media(max-width:760px){
+ main:has(.mob-narrative,.cz-case,.hailar-intro) :is(h1,h2,h3,[id],.mob-narrative-chapter,.mob-narrative-heading,.edit-copy){scroll-margin-top:calc(66px + env(safe-area-inset-top))}
+ html body main .mob-narrative,html body main .case-hero.shell .hero-figure,html body main.shell article>figure:first-of-type,html body main .case-story:not(:has(.hailar-intro)) .opening-view,main .case-screen:has(+.case-paper .mob-narrative) {width:100vw;max-width:none;margin-inline:calc(50% - 50vw)}
+ main .mob-narrative .mob-narrative-single .mob-narrative-images,main .mob-narrative .mob-narrative-images .mob-narrative-image:nth-child(2){width:100%;margin-inline:auto}
+ main .mob-narrative :is(.mob-narrative-heading,.mob-narrative-intro,.mob-narrative-image figcaption),main .case-screen .screen-bar,main .hero-figure figcaption,main.shell article>figure:first-of-type figcaption{width:auto;margin-inline:16px}
+ main .mob-narrative .mob-photography{width:auto;margin-inline:16px;grid-template-columns:minmax(0,42%) minmax(0,1fr);align-items:start}
+ main .mob-narrative .mob-photography h4 {font-size:15px}
+ main .mob-narrative .mob-photography p {font-size:14px}
+ main .case-screen:has(+.case-paper .mob-narrative){margin-top:52px}
+}
+@media(min-width:1000px){
+ html[data-mob-project="volvo-service-skills"] body main .case-hero.shell{display:grid;grid-template-columns:minmax(0,1fr) 568px;column-gap:4%;width:min(94vw,1280px);align-items:end}
+ html[data-mob-project="volvo-service-skills"] body main .case-hero.shell .hero-title h1{font-size:clamp(32px,3.1vw,52px);word-break:keep-all}
+ html[data-mob-project="volvo-service-skills"] .case-hero .hero-figure{grid-column:2;grid-row:1/3}
+ html[data-mob-project="volvo-service-skills"] .case-hero .hero-meta{grid-column:1;align-self:start}
+}
+@media(max-width:999px){
+ html[data-mob-project="volvo-service-skills"] body main .case-hero.shell .hero-title h1{word-break:keep-all;font-size:clamp(30px,7.6vw,42px)}
+}
+main .hailar-highlights{scroll-margin-top:calc(92px + env(safe-area-inset-top))}
+@media(min-width:761px){
+ main .case-screen:has(+.case-paper .mob-narrative){margin-top:64px}
+}
