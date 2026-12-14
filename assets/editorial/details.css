@@ -120,3 +120,19 @@ main .hailar-highlights{scroll-margin-top:calc(92px + env(safe-area-inset-top))}
 @media(min-width:761px){
  main .case-screen:has(+.case-paper .mob-narrative){margin-top:64px}
 }
+
+/* Related views retain their source aspect ratios. */
+main .mob-narrative .mob-narrative-chapter .mob-narrative-images {gap:clamp(20px,2vw,36px);align-items:start}
+main .mob-narrative .mob-narrative-chapter .mob-narrative-image {margin-inline:auto}
+main .mob-narrative .mob-narrative-chapter .mob-narrative-image figcaption{line-height:1.55}
+@media(min-width:761px){
+ main .mob-narrative .mob-narrative-duo:not(.mob-compact,.mob-tall) .mob-narrative-images{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:end}
+ main .mob-narrative .mob-narrative-balance .mob-narrative-images,main .mob-narrative .mob-narrative-triptych .mob-narrative-images{grid-template-columns:repeat(2,minmax(0,1fr))}
+ main .mob-narrative .mob-narrative-variants .mob-narrative-images{grid-template-columns:repeat(3,minmax(0,1fr))}
+ main .mob-narrative :is(.mob-narrative-triptych,.mob-narrative-variants) .mob-narrative-image:first-child {grid-column:1/-1}
+ main .mob-narrative .mob-narrative-chapter :is(.mob-narrative-image a,.mob-narrative-image img){height:auto}
+}
+@media(max-width:760px){
+ main .mob-narrative .mob-narrative-chapter .mob-narrative-images {display:grid;grid-template-columns:minmax(0,1fr);width:100%}
+ main .mob-narrative .mob-narrative-chapter .mob-narrative-images .mob-narrative-image {width:100%;margin-inline:auto}
+}
