@@ -199,3 +199,21 @@ body[data-page="home"] {
   [data-page="home"] .home-intro.hero { padding-top: 34px; }
   [data-page="home"] .home-featured .home-image { aspect-ratio: 16 / 10; }
 }
+
+@media (prefers-reduced-motion:no-preference) {
+  :is(.nav a,.menu,.next-project,.project-nav a,.zoom-trigger,.lang,.arrow-link,.close-lightbox,.lightbox button,.home-project-link) { transition: color 150ms ease, background-color 160ms ease, scale 140ms ease, filter 160ms ease; }
+  @media (hover:hover) and (pointer:fine) {
+    :is(.nav a,.menu,.next-project,.project-nav a,.zoom-trigger,.lang,.arrow-link,.close-lightbox,.lightbox button,.home-project-link):hover {filter:brightness(1.16);}
+  }
+  :is(.nav a,.menu,.next-project,.project-nav a,.zoom-trigger,.lang,.arrow-link,.close-lightbox,.lightbox button,.home-project-link):active {scale:.963;filter:brightness(.82);transition-duration:65ms;}
+}
+:is(.nav a,.menu,.next-project,.project-nav a,.zoom-trigger,.lang,.arrow-link,.close-lightbox,.lightbox button,.home-project-link):focus-visible {outline:2px solid currentColor;outline-offset:3px;}
+
+@media (prefers-reduced-motion:no-preference) {
+ ::view-transition-group(root), ::view-transition-new(root), ::view-transition-old(root) {animation-duration:205ms;}
+ html[data-mob-arrival] .motion-enter :is(.project-details[open] .project-facts,.hero h1,.simple h1,.simple p,.simple .eyebrow,.detail-head .back,.hero .eyebrow,.detail-title h1,.detail-description,.detail-title .discipline,.hero-note,#works,.gallery) {animation:none;}
+ .next-project .arrow {transition:translate 170ms ease;}
+ .next-project:is(:focus-visible,:hover) .arrow {translate:4px 0;}
+ .lightbox[open]::backdrop {animation:mob-glass 145ms ease-out;}
+ @keyframes mob-glass {from{opacity:.7} to{opacity:1}}
+}

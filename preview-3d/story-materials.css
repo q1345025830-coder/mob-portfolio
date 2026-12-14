@@ -120,21 +120,8 @@ html[data-mob-project] body{background-color:var(--mob-tone)} html[data-mob-proj
     opacity: 1;
     transform: none;
   }
-  html[data-mob-arrival="holding"]::after, html[data-mob-arrival="shown"]::after {
-    content: "";
-    position: fixed;
-    z-index: 90;
-    inset: 0;
-    pointer-events: none;
-    background: var(--mob-handoff, var(--mob-tone, #101010));
-  }
-  html[data-mob-arrival="shown"]::after { animation: mob-case-reveal 275ms cubic-bezier(.2,.65,.28,1) both; }
+  html[data-mob-arrival] :is(.cz-hero-media,.cz-identity,.detail-head *, .hailar-hero *, .gallery) {animation:none !important;}
 }
-@keyframes mob-case-reveal {
-  from { opacity: 1; visibility: visible; }
-  to { opacity: 0; visibility: hidden; }
-}
-
 /* Sticky legacy shells keep their original flow height while the case continues behind them. */
 html[data-mob-project] .mob-case-masthead-shell {
   position: sticky;
@@ -210,4 +197,25 @@ html[data-mob-project] body .mob-case-masthead::after { content: none; }
   color: #d1cac0;
   font: 500 13px/1.4 system-ui, sans-serif;
   pointer-events: none;
+}
+
+@media (prefers-reduced-motion:no-preference) {
+  @view-transition {navigation:auto;}
+  ::view-transition-group(root), ::view-transition-old(root), ::view-transition-new(root) {
+    animation-duration:205ms;
+    animation-timing-function:cubic-bezier(.23,.68,.33,1);
+  }
+}
+@media (prefers-reduced-motion:reduce) { @view-transition {navigation:none;} }
+
+@media (prefers-reduced-motion:no-preference) {
+  :is(.case-brand-return,.case-tools a,.case-tools button,.cz-jump,.case-end a,dialog button,.cz-image-link,.hailar-archive button) { transition: color 150ms ease, background-color 160ms ease, scale 140ms ease, filter 160ms ease; }
+  @media (hover:hover) and (pointer:fine) {
+    :is(.case-brand-return,.case-tools a,.case-tools button,.cz-jump,.case-end a,dialog button,.cz-image-link,.hailar-archive button):hover {filter:brightness(1.16);}
+  }
+  :is(.case-brand-return,.case-tools a,.case-tools button,.cz-jump,.case-end a,dialog button,.cz-image-link,.hailar-archive button):active {scale:.963;filter:brightness(.82);transition-duration:65ms;}
+}
+:is(.case-brand-return,.case-tools a,.case-tools button,.cz-jump,.case-end a,dialog button,.cz-image-link,.hailar-archive button):focus-visible {outline:2px solid currentColor;outline-offset:3px;}
+
+@media (prefers-reduced-motion:no-preference) {
 }

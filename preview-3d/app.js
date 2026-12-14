@@ -24,7 +24,7 @@ let preferredKey;
 let scene, press, mouse, hovered, returned, leaving;
 let ready = false, gridStarted = false, suppressClick = false, restoring = false;
 let frame = 0, lastFrame = 0;
-let exitCurtain;
+let unlockTimer;
 let preparedCase, previewTimer;
 
 if (new URLSearchParams(location.search).has('diagnose')) {
@@ -140,6 +140,8 @@ function switchMode(nextSection, nextView, updateHash = true) {
   section = nextSection;
   workView = nextView;
   updatePanels();
+  const panel = section === 'resume' ? resume : gridVisible() ? grid : list;
+  if (!reduced.matches) panel.animate?.([{opacity:.76},{opacity:1}], {duration:170,easing:'ease-out'});
   scroller.scrollTop = scrollOffsets[visibleMode()];
   saveEntry(null, updateHash);
 }
@@ -307,8 +309,7 @@ function clearReturned() {
 function restoreEntry(resetOnReload = false) {
   leaving = null;
   delete document.body.dataset.caseTheme;
-  exitCurtain?.remove();
-  exitCurtain = null;
+  clearTimeout(unlockTimer);
   document.querySelector('[data-case-navigation]')?.remove();
   stage.classList.remove('is-leaving', 'is-case-leaving', 'is-dragging');
   clearReturned();
@@ -444,12 +445,7 @@ window.addEventListener('pointerup', event => {
   // The browser may withhold a compatibility click after a touch drag.
   // Open only when this new press starts and ends on the same projected card.
   saveEntry(link.dataset.project);
-  if (reduced.matches) {
-    leaving = link;
-    location.assign(link.href);
-  } else {
-    exitToProject(link);
-  }
+  exitToProject(link);
 });
 window.addEventListener('pointercancel', event => endPress(event, false));
 stage.addEventListener('lostpointercapture', event => {
@@ -546,51 +542,28 @@ function exitToProject(link) {
   stopGlide();
   cancelAnimationFrame(frame);
   frame = lastFrame = 0;
-  const { caseTheme } = link.dataset;
-  const url = new URL(link.href);
-  if ((!caseTheme && !link.hasAttribute('data-case-transition')) || reduced.matches) {
-    location.assign(url.href);
-    return;
+  // These two pages embed the previous arrival script and opt in via sessionStorage.
+  if (!reduced.matches && 'onpagereveal' in window &&
+      ['xt5-creative-exhibition', 'volvo-music-festival'].includes(link.dataset.project)) {
+    const target = new URL(link.href);
+    try {
+      sessionStorage.setItem('mobCaseArrival', JSON.stringify({
+        destination: target.pathname + target.search + target.hash,
+        sentAt: Date.now(),
+        native: true
+      }));
+    } catch { /* The link still works when storage is unavailable. */ }
   }
-  if (caseTheme) document.body.dataset.caseTheme = caseTheme;
-  if (gridVisible()) stage.classList.add('is-case-leaving');
-  const native = Boolean(link.dataset.casePreview && 'onpagereveal' in window);
-  if (native) {
-    const optIn = document.createElement('style');
-    optIn.dataset.caseNavigation = '';
-    optIn.textContent = '@view-transition { navigation: auto; }';
-    document.head.append(optIn);
-  }
-  const curtain = document.createElement('div');
-  curtain.className = 'mob-entry-curtain is-rising';
-  curtain.classList.toggle('is-tinted', native);
-  curtain.setAttribute('aria-hidden', 'true');
-  document.body.append(curtain);
-  exitCurtain = curtain;
-
-  let sent = false;
-  function navigate() {
-    if (sent || leaving !== link) return;
-    sent = true;
-    if (!reduced.matches) {
-      try {
-        sessionStorage.setItem('mobCaseArrival', JSON.stringify({
-          destination: url.pathname + url.search + url.hash,
-          color: getComputedStyle(curtain).backgroundColor,
-          sentAt: Date.now(),
-          native,
-        }));
-      } catch { /* Standard navigation still works with storage disabled. */ }
-    }
-    location.assign(url.href);
-  }
-
-  prepareCase(link);
-  const navigationTimer = setTimeout(navigate, 185);
-  curtain.addEventListener('animationend', () => {
-    clearTimeout(navigationTimer);
-    navigate();
-  }, { once: true });
+  // Navigate on input. Never wait for animation or the next image.
+  const unlock = () => {
+    if (leaving !== link) return;
+    leaving = null;
+    redraw();
+  };
+  clearTimeout(unlockTimer);
+  unlockTimer = setTimeout(unlock, 850);
+  try { location.assign(link.href); }
+  catch (error) { unlock(); throw error; }
 }
 
 stage.addEventListener('pointerover', event => {
@@ -620,11 +593,16 @@ reduced.addEventListener('change', () => {
   }
   redraw();
 });
-window.addEventListener('pagereveal', event => {
-  event.viewTransition?.ready.catch(() => {});
-  event.viewTransition?.updateCallbackDone.catch(() => {});
-  event.viewTransition?.finished.catch(() => {});
-});
+// A skipped cross-document animation must leave ordinary navigation usable.
+function handleTransitionCancellation(event) {
+  const transition = event.viewTransition;
+  if (!transition) return;
+  transition.ready.catch(() => {});
+  transition.updateCallbackDone.catch(() => {});
+  transition.finished.catch(() => {});
+}
+window.addEventListener('pageswap', handleTransitionCancellation);
+window.addEventListener('pagereveal', handleTransitionCancellation);
 window.addEventListener('pageshow', event => {
   if (event.persisted) restoreEntry();
 });

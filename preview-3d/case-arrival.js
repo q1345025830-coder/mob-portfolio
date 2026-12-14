@@ -1,46 +1,30 @@
 (() => {
   const root = document.documentElement;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const key = location.pathname + location.search + location.hash;
-  let intent;
-  try {
-    const record = JSON.parse(sessionStorage.getItem('mobCaseArrival'));
-    if (record?.destination === key) {
-      sessionStorage.removeItem('mobCaseArrival');
-      if (!reduced.matches && performance.getEntriesByType('navigation')[0]?.type === 'navigate'
-        && Date.now() - record.sentAt < 45000) intent = record;
-    }
-  } catch { /* The canonical page also works without stored handoff state. */ }
-
-  let opened = false;
-  if (intent) {
-    root.dataset.mobArrival = intent.native ? 'native' : 'holding';
-    const navigation = document.createElement('style');
-    navigation.textContent = intent.native ? '@view-transition { navigation: auto; }'
-      : '@view-transition { navigation: none; }';
-    document.head.append(navigation);
-    if (intent.color && CSS.supports('color', intent.color)) root.style.setProperty('--mob-handoff', intent.color);
-    if (intent.native) {
-      addEventListener('pagereveal', event => {
-        const transition = event.viewTransition;
-        if (!transition) {
-          root.dataset.mobArrival = opened ? 'shown' : 'holding';
-          return;
-        }
-        transition.finished.then(() => {
-          if (root.dataset.mobArrival === 'native') root.dataset.mobArrival = 'settled';
-        }, () => {
-          root.dataset.mobArrival = 'holding';
-          requestAnimationFrame(() => requestAnimationFrame(show));
-        });
-        transition.ready.catch(() => {
-          root.dataset.mobArrival = 'holding';
-          requestAnimationFrame(() => requestAnimationFrame(show));
-        });
-      }, { once: true });
-    }
+  // Declare the opt-in before external styles arrive on a cold navigation.
+  const navigation = document.createElement('style');
+  navigation.textContent = '@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }';
+  document.head.append(navigation);
+  const nav = performance.getEntriesByType('navigation')[0];
+  if (nav?.type === 'back_forward' || document.referrer.startsWith(location.origin + '/')) {
+    root.dataset.mobArrival = 'settled';
   }
-
+  // A skipped cross-document animation must leave ordinary navigation usable.
+  function handleTransitionCancellation(event) {
+    const transition = event.viewTransition;
+    if (!transition) return;
+    transition.ready.catch(() => {});
+    transition.updateCallbackDone.catch(() => {});
+    transition.finished.catch(() => {});
+  }
+  window.addEventListener('pageswap', handleTransitionCancellation);
+  window.addEventListener('pagereveal', handleTransitionCancellation);
+  addEventListener('pagereveal', e => {
+    const transition = e.viewTransition;
+    if (!transition) return;
+    root.dataset.mobArrival = 'settled';
+    if (reduced.matches) transition.skipTransition();
+  });
   function upgradeHero() {
     const hero = document.querySelector('img[data-entry-srcset]');
     if (!hero) {
@@ -72,48 +56,5 @@
     }
   }
 
-  function show() {
-    if (root.dataset.mobArrival === 'holding') root.dataset.mobArrival = 'shown';
-    upgradeHero();
-  }
-
-  function reveal() {
-    if (opened || !document.body) return;
-    if (intent && !document.querySelector('main h1')) return;
-    if (root.hasAttribute('data-entry-intro') && !document.querySelector('[data-case-entry-intro]')) return;
-    opened = true;
-    observer.disconnect();
-    requestAnimationFrame(() => requestAnimationFrame(show));
-  }
-
-  addEventListener('pagereveal', event => {
-    event.viewTransition?.ready.catch(() => {});
-    event.viewTransition?.updateCallbackDone.catch(() => {});
-    event.viewTransition?.finished.catch(() => {});
-  });
-
-  addEventListener('pageswap', event => {
-    const outgoing = event.viewTransition;
-    if (!outgoing) return;
-    outgoing.ready.catch(() => {});
-    outgoing.finished.catch(() => {});
-    outgoing.updateCallbackDone.catch(() => {});
-    if (intent) outgoing.skipTransition();
-  });
-
-  const observer = new MutationObserver(reveal);
-  observer.observe(root, { childList: true, subtree: true });
-  addEventListener('DOMContentLoaded', reveal, { once: true });
-  setTimeout(() => {
-    if (opened) return;
-    observer.disconnect();
-    opened = true;
-    show();
-  }, 2600);
-  addEventListener('pageshow', event => {
-    if (event.persisted && intent) root.dataset.mobArrival = 'shown';
-  });
-  reduced.addEventListener('change', () => {
-    if (reduced.matches && intent) root.dataset.mobArrival = 'shown';
-  });
+  upgradeHero();
 })();

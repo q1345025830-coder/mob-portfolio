@@ -108,10 +108,6 @@
     link.addEventListener('click', event => {
       if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       // The grid restores its prior camera and focus on history traversal.
-      const optOut = document.createElement('style');
-      optOut.textContent = '@view-transition { navigation: none; }';
-      document.head.append(optOut);
-      addEventListener('pageshow', () => optOut.remove(), { once: true });
       if (history.state?.mobBrandFromWork || history.state?.mobXt5FromGrid || history.state?.fromMobGrid) {
         event.preventDefault();
         history.back();

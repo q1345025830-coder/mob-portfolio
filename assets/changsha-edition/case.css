@@ -113,5 +113,63 @@ html[data-mob-project="cadillac-changsha"] body .mob-case-masthead .lang {color:
     height:calc(62px + var(--masthead-inset));
   }
 }
+/* Keep the work and its title on common edges. */
+.cz-case { padding-inline: 0; max-width: min(100%,clamp(1040px,129vh,1320px)); }
+.cz-hero { width:100%; padding-block: 14px clamp(70px,7vw,118px); }
+.cz-identity { margin-top: 22px; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap: 18px 8%; align-items:start; }
+.cz-identity h1 { margin-top: 8px; font-size:clamp(42px,4.15vw,72px); line-height:1.12; letter-spacing:-.04em; }
+.cz-identity>div:last-child { justify-self:end; width:min(100%,23em); }
+.cz-intro { max-width:none; line-height:1.75; color:#d8d5ce; }
+.cz-jump { margin-top: 7px; font-size:14px; }
+.cz-hero figcaption,.cz-media figcaption { font-size:13px; }
+.cz-chapter { padding-top:clamp(26px,3.8vw,60px); margin-bottom:clamp(66px,8vw,132px); }
+.cz-heading p { color:#d8d5ce; line-height:1.8; }
+.cz-reference figcaption { padding-top: 12px; }
+.cz-reference figcaption strong { font-size:13px; color:#d8d5ce; }
+.cz-reference figcaption p { font-size:12px; }
+.cz-heading .cz-tag { display:block; font-size:12px; }
+.cz-archive h2 { font-size:clamp(28px,3vw,46px); }
+@media (min-width: 980px) {
+  .cz-chapter { display:grid; grid-template-columns: minmax(0,2.45fr) minmax(0,1fr); grid-template-rows:auto 1fr; gap:24px 5%; }
+  .cz-chapter .cz-grid { display:contents; }
+  .cz-chapter .cz-feature-media { grid-column:1;grid-row:1/3; align-self:start; }
+  .cz-heading { grid-row:1; grid-column:2; display:block; margin:0; }
+  .cz-heading h2 { font-size:clamp(28px,2.55vw,43px); margin:12px 0 18px; }
+  .cz-heading p { max-width:19em; text-wrap:pretty; }
+  .cz-chapter .cz-reference { grid-column:2; grid-row:2; align-self:end; width:85%; }
+  .cz-chapter[aria-labelledby="cz-faces"] { grid-template-columns:minmax(0,1fr) minmax(0,2.6fr); }
+  .cz-chapter[aria-labelledby="cz-faces"] .cz-heading { grid-column:1; }
+  .cz-grid--material .cz-reference { grid-column:1; }
+  .cz-grid--material .cz-feature-media { grid-column:2; }
+  .cz-pair { grid-column:1/-1; grid-row:3; width:100%; margin-top:clamp(16px,3vw,46px); gap:5%; grid-template-columns:minmax(0,1fr) minmax(0,1.7fr); }
+}
+@media(max-width:979px) {
+  .cz-identity,.cz-heading { grid-template-columns:1fr; gap:10px; }
+  .cz-identity>div:last-child { justify-self:start; width:100%; }
+  .cz-heading p { max-width:none; }
+  .cz-pair {width:100%;}
+}
+@media(max-width:680px) {
+  .cz-hero { padding:8px 0 50px; }
+  .cz-hero>.cz-media,.cz-feature-media { margin-inline:calc(-1 * var(--gutter)); }
+  .cz-hero figcaption,.cz-feature-media figcaption { margin-inline:var(--gutter); }
+  .cz-identity {margin-top:24px;}
+  .cz-identity h1 {font-size:clamp(34px,9.4vw,48px);}
+  .cz-intro {text-wrap:pretty;}
+  .cz-heading {margin-bottom:22px;}
+  .cz-heading h2 {font-size:clamp(26px,7vw,34px);}
+  .cz-grid .cz-reference {display:grid;grid-template-columns:45% 1fr;gap:14px;align-items:center;width:100%;margin:8px 0 0;}
+  .cz-reference figcaption {padding-top:0;}
+  .cz-reference figcaption strong {display:block;font-size:13px;line-height:1.55;}
+  .cz-reference figcaption p {font-size:12px;}
+  .cz-reference figcaption p a {display:inline-block;}
+  .cz-pair {margin-top:44px;gap:24px;}
+  .cz-pair > figure:first-child {width:78%;margin-inline:0 auto;}
+  .cz-archive-grid figcaption {font-size:12px;}
+}
+@media(prefers-reduced-motion:reduce) {
+  html[data-cz-edition] {scroll-behavior:auto}
+}
+
 /* Keep the existing scroll meter above the full-width backdrop. */
 html[data-mob-project="cadillac-changsha"] body > .reading-progress { z-index: 21; }

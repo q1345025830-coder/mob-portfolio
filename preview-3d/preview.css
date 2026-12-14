@@ -653,22 +653,32 @@ body:not(.is-spatial) #work-grid { padding-bottom: 18px; }
 }
 
 
-.mob-entry-curtain {
-  position: fixed;
-  z-index: 30;
-  inset: 0;
-  pointer-events: none;
-  background-color: var(--case-tone, #252423);
-  transform: translateY(100%);
+
+@media (prefers-reduced-motion:no-preference) {
+  @view-transition {navigation:auto;}
+  ::view-transition-group(root), ::view-transition-old(root), ::view-transition-new(root) {
+    animation-duration:205ms;
+    animation-timing-function:cubic-bezier(.23,.68,.33,1);
+  }
 }
-.mob-entry-curtain.is-rising { animation: mob-entry-rise 135ms cubic-bezier(.25,.58,.25,1) both; }
-@keyframes mob-entry-rise { to { transform: translateY(0); } }
-.mob-entry-curtain.is-tinted { opacity: .78; }
-.is-case-leaving :is(.scene,.projects) {
-  transform: scale(.989);
-  transition: transform 250ms ease;
+@media (prefers-reduced-motion:reduce) { @view-transition {navigation:none;} }
+
+@media (prefers-reduced-motion:no-preference) {
+  :is(.switcher button,.reset,.project-row) { transition: color 150ms ease, background-color 160ms ease, scale 140ms ease, filter 160ms ease; }
+  @media (hover:hover) and (pointer:fine) {
+    :is(.switcher button,.reset,.project-row):hover {filter:brightness(1.16);}
+  }
+  :is(.switcher button,.reset,.project-row):active {scale:.963;filter:brightness(.82);transition-duration:65ms;}
 }
-@media (prefers-reduced-motion: reduce) {
-  .mob-entry-curtain { display: none; }
-  .is-case-leaving :is(.scene,.projects) { transform: none; transition: none; }
+:is(.switcher button,.reset,.project-row):focus-visible {outline:2px solid currentColor;outline-offset:3px;}
+
+@media (prefers-reduced-motion:no-preference) {
+ /* Keep the real outgoing detail visible as the wall rehydrates. */
+ ::view-transition-old(root) { animation:mob-return-out 245ms ease-out both;mix-blend-mode:normal; }
+ ::view-transition-new(root) { animation:mob-return-in 245ms ease-out both;mix-blend-mode:normal; }
+ @keyframes mob-return-out { from,to {opacity:1} }
+ @keyframes mob-return-in { 0%,25% {opacity:0} 100% {opacity:1} }
+ .switcher button {transition:background-color 155ms ease,color 155ms ease,scale 140ms ease,filter 150ms ease;}
+ .row-arrow {transition:translate 170ms ease,color 140ms ease;}
+ .project-row:is(:focus-visible,:hover) .row-arrow {translate:3px 0;}
 }
