@@ -77,3 +77,41 @@ html[data-cz-edition] { background: var(--cz-bg); }
 @media (max-width: 680px) { .cz-heading p {max-width: none;} }
 
 @media (min-width:681px) { .cz-heading p { text-wrap: balance; } }
+
+/* The original masthead keeps its hit targets and flow height. */
+html[data-mob-project="cadillac-changsha"] body .header {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+  margin-top: 0;
+}
+@media (min-width: 761px) {
+  html[data-mob-project="cadillac-changsha"] body .header {
+    padding-inline: calc(clamp(16px,2vw,28px) + 1px);
+    padding-top: calc(1px + env(safe-area-inset-top,0px));
+  }
+}
+html[data-mob-project="cadillac-changsha"] body .mob-case-masthead::before {
+  position: fixed;
+  inset: 0 0 auto;
+  width: auto;
+  translate: none;
+  height: calc(102px + var(--masthead-inset));
+  background: linear-gradient(180deg, rgba(211,223,240,.091),rgba(211,223,240,.033) 40%,transparent 77%),
+              linear-gradient(180deg,rgba(18,19,21,.75),rgba(18,19,21,.69) 45%,transparent);
+  -webkit-backdrop-filter: blur(14px) saturate(.75);
+  backdrop-filter: blur(14px) saturate(.75);
+  --fog: linear-gradient(#000 0% 43%,rgba(0,0,0,.6) 67%, transparent 100%);
+  -webkit-mask-image: var(--fog);
+  mask-image: var(--fog);
+}
+html[data-mob-project="cadillac-changsha"] body .mob-case-masthead .lang {color:#e2e4e6;}
+@media (max-width:760px) {
+  html[data-mob-project="cadillac-changsha"] body .mob-case-masthead::before {
+    height:calc(62px + var(--masthead-inset));
+  }
+}
+/* Keep the existing scroll meter above the full-width backdrop. */
+html[data-mob-project="cadillac-changsha"] body > .reading-progress { z-index: 21; }
